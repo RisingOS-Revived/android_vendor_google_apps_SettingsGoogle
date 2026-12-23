@@ -424,7 +424,7 @@
     <string name="software_update_banner_checking">ଅପଡେଟଗୁଡ଼ିକ ପାଇଁ ଯାଞ୍ଚ କରାଯାଉଛି…</string>
     <string name="software_update_banner_up_to_date">ଆପଣଙ୍କ ଡିଭାଇସ ଅପଟୁଡେଟ ଅଛି</string>
     <string name="software_update_banner_update_available">ଅପଡେଟଗୁଡ଼ିକ ଉପଲବ୍ଧ ଅଛି</string>
-    <string name="software_update_can_be_updated_header">ଆପଣଙ୍କ Pixelକୁ ଆହୁରି ଉନ୍ନତ କରନ୍ତୁ</string>
+    <string name="software_update_can_be_updated_header">ଆପଣଙ୍କ %1$sକୁ ଆହୁରି ଉନ୍ନତ କରନ୍ତୁ</string>
     <string name="software_update_detail_indication_1_update_available">1 ଅପଡେଟ ଉପଲବ୍ଧ ଅଛି</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d ଅପଡେଟ ଉପଲବ୍ଧ ଅଛି</string>
     <string name="software_update_detail_indication_action_required">ପଦକ୍ଷେପ ନେବା ଆବଶ୍ୟକ</string>
@@ -432,7 +432,7 @@
     <string name="software_update_entry_up_to_date_summary">ଆପଣଙ୍କ Pixelକୁ ଅପଟୁଡେଟ ରଖନ୍ତୁ</string>
     <string name="software_update_pending_update_summary">ବିଚାରାଧୀନ ଅପଡେଟ</string>
     <string name="software_update_unknown_state_summary">ପରେ ପୁଣି ଯାଞ୍ଚ କରନ୍ତୁ</string>
-    <string name="software_update_up_to_date_header">ଆପଣଙ୍କ Pixel ଅପଟୁଡେଟ ଅଛି</string>
+    <string name="software_update_up_to_date_header">ଆପଣଙ୍କ %1$s ଅପଟୁଡେଟ ଅଛି</string>
     <string name="software_update_up_to_date_summary">ଅପଟୁଡେଟ</string>
     <string name="software_update_up_to_specific_date_summary">%1$sରେ ଅପଡେଟ କରାଯାଇଛି</string>
     <string name="software_update_update_available_summary">ଅପଡେଟ ଉପଲବ୍ଧ ଅଛି</string>

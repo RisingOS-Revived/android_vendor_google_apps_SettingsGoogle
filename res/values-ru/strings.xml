@@ -424,7 +424,7 @@
     <string name="software_update_banner_checking">Поиск обновлений…</string>
     <string name="software_update_banner_up_to_date">На устройстве установлена последняя версия ПО</string>
     <string name="software_update_banner_update_available">Доступны обновления</string>
-    <string name="software_update_can_be_updated_header">Сделайте Pixel ещё лучше</string>
+    <string name="software_update_can_be_updated_header">Сделайте %1$s ещё лучше</string>
     <string name="software_update_detail_indication_1_update_available">Доступно 1 обновление</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">Доступно обновлений: %1$d</string>
     <string name="software_update_detail_indication_action_required">Требуется действие</string>

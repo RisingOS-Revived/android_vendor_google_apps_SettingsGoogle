@@ -424,7 +424,7 @@
     <string name="software_update_banner_checking">အပ်ဒိတ်များကို စစ်ဆေးနေသည်…</string>
     <string name="software_update_banner_up_to_date">သင့်စက် အပ်ဒိတ်ဖြစ်ပါသည်</string>
     <string name="software_update_banner_update_available">အပ်ဒိတ်များ ရနိုင်ပါပြီ</string>
-    <string name="software_update_can_be_updated_header">သင့် Pixel ပိုကောင်းအောင်လုပ်ခြင်း</string>
+    <string name="software_update_can_be_updated_header">သင့် %1$s ပိုကောင်းအောင်လုပ်ခြင်း</string>
     <string name="software_update_detail_indication_1_update_available">အပ်ဒိတ် ၁ ခု ရနိုင်သည်</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">အပ်ဒိတ် %1$d ခုရနိုင်သည်</string>
     <string name="software_update_detail_indication_action_required">လုပ်ဆောင်ချက် လိုအပ်သည်</string>
@@ -432,7 +432,7 @@
     <string name="software_update_entry_up_to_date_summary">သင့် Pixel ကို အပ်ဒိတ်ဖြစ်အောင်ထားပါ</string>
     <string name="software_update_pending_update_summary">အပ်ဒိတ်လုပ်နေဆဲ</string>
     <string name="software_update_unknown_state_summary">နောက်မှထပ်စစ်ကြည့်ပါ</string>
-    <string name="software_update_up_to_date_header">သင့် Pixel အပ်ဒိတ်ဖြစ်ပါသည်</string>
+    <string name="software_update_up_to_date_header">သင့် %1$s အပ်ဒိတ်ဖြစ်ပါသည်</string>
     <string name="software_update_up_to_date_summary">အပ်ဒိတ်ဖြစ်နေသည်</string>
     <string name="software_update_up_to_specific_date_summary">%1$s တွင် အပ်ဒိတ်လုပ်လိုက်သည်</string>
     <string name="software_update_update_available_summary">အပ်ဒိတ် ရနိုင်သည်</string>

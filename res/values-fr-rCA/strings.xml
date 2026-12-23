@@ -424,7 +424,7 @@
     <string name="software_update_banner_checking">Recherche de mises à jour en cours…</string>
     <string name="software_update_banner_up_to_date">Votre appareil est à jour</string>
     <string name="software_update_banner_update_available">Mises à jour proposées</string>
-    <string name="software_update_can_be_updated_header">Rendez votre Pixel encore meilleur</string>
+    <string name="software_update_can_be_updated_header">Rendez votre %1$s encore meilleur</string>
     <string name="software_update_detail_indication_1_update_available">1 mise à jour proposée</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d mises à jour proposées</string>
     <string name="software_update_detail_indication_action_required">Action requise</string>
@@ -432,7 +432,7 @@
     <string name="software_update_entry_up_to_date_summary">Gardez votre Pixel à jour</string>
     <string name="software_update_pending_update_summary">Mise à jour en attente</string>
     <string name="software_update_unknown_state_summary">Revenez plus tard</string>
-    <string name="software_update_up_to_date_header">Votre Pixel est à jour</string>
+    <string name="software_update_up_to_date_header">Votre %1$s est à jour</string>
     <string name="software_update_up_to_date_summary">À jour</string>
     <string name="software_update_up_to_specific_date_summary">Mis à jour le %1$s</string>
     <string name="software_update_update_available_summary">Mise à jour proposée</string>

@@ -424,7 +424,7 @@
     <string name="software_update_banner_checking">Шинэчлэлт байгаа эсэхийг шалгаж байна…</string>
     <string name="software_update_banner_up_to_date">Таны төхөөрөмж хамгийн шинэ байна</string>
     <string name="software_update_banner_update_available">Шинэчлэлт хийх боломжтой байна</string>
-    <string name="software_update_can_be_updated_header">Pixel-ээ илүү сайжруулаарай</string>
+    <string name="software_update_can_be_updated_header">%1$s-ээ илүү сайжруулаарай</string>
     <string name="software_update_detail_indication_1_update_available">1 шинэчлэлт боломжтой</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d шинэчлэлт боломжтой</string>
     <string name="software_update_detail_indication_action_required">Арга хэмжээ авах шаардлагатай</string>
@@ -432,7 +432,7 @@
     <string name="software_update_entry_up_to_date_summary">Pixel-ээ хамгийн шинэ байлгаарай</string>
     <string name="software_update_pending_update_summary">Шинэчлэлт хүлээгдэж байна</string>
     <string name="software_update_unknown_state_summary">Дараа дахин шалгана уу</string>
-    <string name="software_update_up_to_date_header">Таны Pixel хамгийн шинэ байна</string>
+    <string name="software_update_up_to_date_header">Таны %1$s хамгийн шинэ байна</string>
     <string name="software_update_up_to_date_summary">Хамгийн шинэ</string>
     <string name="software_update_up_to_specific_date_summary">%1$s болгож шинэчилсэн</string>
     <string name="software_update_update_available_summary">Шинэчлэлт боломжтой</string>

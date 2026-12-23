@@ -424,7 +424,7 @@
     <string name="software_update_banner_checking">Notiek atjauninājumu pārbaude…</string>
     <string name="software_update_banner_up_to_date">Jūsu ierīce ir atjaunināta</string>
     <string name="software_update_banner_update_available">Ir pieejami atjauninājumi</string>
-    <string name="software_update_can_be_updated_header">Padariet savu Pixel ierīci vēl labāku</string>
+    <string name="software_update_can_be_updated_header">Padariet savu %1$s ierīci vēl labāku</string>
     <string name="software_update_detail_indication_1_update_available">Ir pieejams 1 atjauninājums</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">Ir pieejami atjauninājumi (kopā %1$d).</string>
     <string name="software_update_detail_indication_action_required">Nepieciešama darbība.</string>
@@ -432,7 +432,7 @@
     <string name="software_update_entry_up_to_date_summary">Atjauniniet savu Pixel ierīci.</string>
     <string name="software_update_pending_update_summary">Neapstiprināts atjauninājums</string>
     <string name="software_update_unknown_state_summary">Vēlāk pārbaudiet vēlreiz.</string>
-    <string name="software_update_up_to_date_header">Pixel ierīce ir atjaunināta</string>
+    <string name="software_update_up_to_date_header">%1$s ierīce ir atjaunināta</string>
     <string name="software_update_up_to_date_summary">Atjaunināta</string>
     <string name="software_update_up_to_specific_date_summary">Atjaunināta šādā datumā: %1$s.</string>
     <string name="software_update_update_available_summary">Ir pieejams atjauninājums</string>

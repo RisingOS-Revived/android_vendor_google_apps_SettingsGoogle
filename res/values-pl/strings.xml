@@ -424,7 +424,7 @@
     <string name="software_update_banner_checking">Sprawdzam dostępność aktualizacji…</string>
     <string name="software_update_banner_up_to_date">Urządzenie ma aktualną wersję oprogramowania</string>
     <string name="software_update_banner_update_available">Dostępne są aktualizacje</string>
-    <string name="software_update_can_be_updated_header">Ulepsz Pixela</string>
+    <string name="software_update_can_be_updated_header">Ulepsz %1$sa</string>
     <string name="software_update_detail_indication_1_update_available">Dostępna 1 aktualizacja</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">Dostępne aktualizacje: %1$d</string>
     <string name="software_update_detail_indication_action_required">Wymagane działanie</string>
@@ -432,7 +432,7 @@
     <string name="software_update_entry_up_to_date_summary">Zadbaj o aktualność Pixela</string>
     <string name="software_update_pending_update_summary">Czeka na aktualizację</string>
     <string name="software_update_unknown_state_summary">Sprawdź ponownie później</string>
-    <string name="software_update_up_to_date_header">Pixel jest aktualny</string>
+    <string name="software_update_up_to_date_header">%1$s jest aktualny</string>
     <string name="software_update_up_to_date_summary">Aktualny</string>
     <string name="software_update_up_to_specific_date_summary">Zaktualizowano %1$s</string>
     <string name="software_update_update_available_summary">Dostępna aktualizacja</string>

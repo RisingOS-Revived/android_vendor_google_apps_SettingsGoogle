@@ -424,7 +424,7 @@
     <string name="software_update_banner_checking">S\'estan cercant actualitzacions…</string>
     <string name="software_update_banner_up_to_date">El dispositiu està actualitzat</string>
     <string name="software_update_banner_update_available">Actualitzacions disponibles</string>
-    <string name="software_update_can_be_updated_header">Millora encara més el Pixel</string>
+    <string name="software_update_can_be_updated_header">Millora encara més el %1$s</string>
     <string name="software_update_detail_indication_1_update_available">1 actualització disponible</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d actualitzacions disponibles</string>
     <string name="software_update_detail_indication_action_required">Acció necessària</string>
@@ -432,7 +432,7 @@
     <string name="software_update_entry_up_to_date_summary">Mantén el Pixel actualitzat</string>
     <string name="software_update_pending_update_summary">Actualització pendent</string>
     <string name="software_update_unknown_state_summary">Torna-ho a comprovar més tard</string>
-    <string name="software_update_up_to_date_header">El Pixel està actualitzat</string>
+    <string name="software_update_up_to_date_header">El %1$s està actualitzat</string>
     <string name="software_update_up_to_date_summary">Actualitzat</string>
     <string name="software_update_up_to_specific_date_summary">Actualitzat el dia %1$s</string>
     <string name="software_update_update_available_summary">Actualització disponible</string>

@@ -424,7 +424,7 @@
     <string name="software_update_banner_checking">Пошук оновлень…</string>
     <string name="software_update_banner_up_to_date">Пристрій оновлено</string>
     <string name="software_update_banner_update_available">Доступні оновлення</string>
-    <string name="software_update_can_be_updated_header">Покращте роботу свого пристрою Pixel</string>
+    <string name="software_update_can_be_updated_header">Покращте роботу свого пристрою %1$s</string>
     <string name="software_update_detail_indication_1_update_available">Доступне 1 оновлення</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">Доступно оновлень: %1$d</string>
     <string name="software_update_detail_indication_action_required">Потрібна дія</string>
@@ -432,7 +432,7 @@
     <string name="software_update_entry_up_to_date_summary">Регулярно оновлюйте пристрій Pixel</string>
     <string name="software_update_pending_update_summary">Очікується оновлення</string>
     <string name="software_update_unknown_state_summary">Спробуйте пізніше</string>
-    <string name="software_update_up_to_date_header">Ваш пристрій Pixel оновлено</string>
+    <string name="software_update_up_to_date_header">Ваш пристрій %1$s оновлено</string>
     <string name="software_update_up_to_date_summary">Оновлено</string>
     <string name="software_update_up_to_specific_date_summary">Оновлено %1$s</string>
     <string name="software_update_update_available_summary">Доступне оновлення</string>

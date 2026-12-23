@@ -424,7 +424,7 @@
     <string name="software_update_banner_checking">กำลังตรวจหาอัปเดต…</string>
     <string name="software_update_banner_up_to_date">อุปกรณ์ของคุณเป็นเวอร์ชันล่าสุดแล้ว</string>
     <string name="software_update_banner_update_available">มีการอัปเดต</string>
-    <string name="software_update_can_be_updated_header">ทำให้ Pixel มีประสิทธิภาพดียิ่งขึ้น</string>
+    <string name="software_update_can_be_updated_header">ทำให้ %1$s มีประสิทธิภาพดียิ่งขึ้น</string>
     <string name="software_update_detail_indication_1_update_available">มีการอัปเดต 1 รายการ</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">มีการอัปเดต %1$d รายการ</string>
     <string name="software_update_detail_indication_action_required">ขอให้ดำเนินการ</string>
@@ -432,7 +432,7 @@
     <string name="software_update_entry_up_to_date_summary">อัปเดต Pixel เป็นเวอร์ชันล่าสุดอยู่เสมอ</string>
     <string name="software_update_pending_update_summary">กำลังรอดำเนินการอัปเดต</string>
     <string name="software_update_unknown_state_summary">กลับมาตรวจสอบอีกครั้งในภายหลัง</string>
-    <string name="software_update_up_to_date_header">Pixel ของคุณเป็นเวอร์ชันล่าสุด</string>
+    <string name="software_update_up_to_date_header">%1$s ของคุณเป็นเวอร์ชันล่าสุด</string>
     <string name="software_update_up_to_date_summary">อัปเดตแล้ว</string>
     <string name="software_update_up_to_specific_date_summary">อัปเดตถึงวันที่ %1$s</string>
     <string name="software_update_update_available_summary">มีเวอร์ชันอัปเดต</string>

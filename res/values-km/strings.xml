@@ -424,7 +424,7 @@
     <string name="software_update_banner_checking">កំពុង​រកមើល​កំណែថ្មី…</string>
     <string name="software_update_banner_up_to_date">ឧបករណ៍​របស់អ្នក​បានដំឡើងកំណែថ្មី​ហើយ</string>
     <string name="software_update_banner_update_available">មានកំណែថ្មី</string>
-    <string name="software_update_can_be_updated_header">ធ្វើឱ្យ Pixel របស់អ្នកកាន់តែប្រសើរ</string>
+    <string name="software_update_can_be_updated_header">ធ្វើឱ្យ %1$s របស់អ្នកកាន់តែប្រសើរ</string>
     <string name="software_update_detail_indication_1_update_available">មាន​កំណែថ្មី 1</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">មាន​កំណែថ្មី %1$d</string>
     <string name="software_update_detail_indication_action_required">តម្រូវឱ្យធ្វើសកម្មភាព</string>
@@ -432,7 +432,7 @@
     <string name="software_update_entry_up_to_date_summary">រក្សាឱ្យ Pixel របស់អ្នកមានកំណែថ្មីបំផុត</string>
     <string name="software_update_pending_update_summary">កំណែថ្មី​កំពុងរង់ចាំ</string>
     <string name="software_update_unknown_state_summary">សូមពិនិត្យមើលម្តងទៀតនៅពេលក្រោយ</string>
-    <string name="software_update_up_to_date_header">Pixel របស់អ្នក​មានកំណែ​ថ្មីបំផុតហើយ</string>
+    <string name="software_update_up_to_date_header">%1$s របស់អ្នក​មានកំណែ​ថ្មីបំផុតហើយ</string>
     <string name="software_update_up_to_date_summary">មានកំណែថ្មីបំផុតហើយ</string>
     <string name="software_update_up_to_specific_date_summary">បានដំឡើងកំណែនៅថ្ងៃទី %1$s</string>
     <string name="software_update_update_available_summary">មាន​កំណែថ្មី</string>

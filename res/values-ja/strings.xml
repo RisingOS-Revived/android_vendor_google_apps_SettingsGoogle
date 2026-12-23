@@ -424,7 +424,7 @@
     <string name="software_update_banner_checking">アップデートを確認中…</string>
     <string name="software_update_banner_up_to_date">お使いのデバイスは最新の状態です</string>
     <string name="software_update_banner_update_available">アップデート利用可能</string>
-    <string name="software_update_can_be_updated_header">Google Pixel がさらに便利に</string>
+    <string name="software_update_can_be_updated_header">Google %1$s がさらに便利に</string>
     <string name="software_update_detail_indication_1_update_available">利用可能なアップデートが 1 件あります</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">利用可能なアップデートが %1$d 件あります</string>
     <string name="software_update_detail_indication_action_required">対応が必要です</string>
@@ -432,7 +432,7 @@
     <string name="software_update_entry_up_to_date_summary">Google Pixel を最新の状態に保つ</string>
     <string name="software_update_pending_update_summary">保留中の更新があります</string>
     <string name="software_update_unknown_state_summary">しばらくしてからもう一度ご確認ください</string>
-    <string name="software_update_up_to_date_header">お使いの Google Pixel は最新の状態です</string>
+    <string name="software_update_up_to_date_header">お使いの Google %1$s は最新の状態です</string>
     <string name="software_update_up_to_date_summary">最新の状態です</string>
     <string name="software_update_up_to_specific_date_summary">%1$sに更新しました</string>
     <string name="software_update_update_available_summary">アップデートが利用可能です</string>

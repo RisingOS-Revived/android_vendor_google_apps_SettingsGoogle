@@ -424,7 +424,7 @@
     <string name="software_update_banner_checking">Се проверува дали има ажурирања…</string>
     <string name="software_update_banner_up_to_date">Вашиот уред е ажуриран</string>
     <string name="software_update_banner_update_available">Достапни се ажурирања</string>
-    <string name="software_update_can_be_updated_header">Направете го Pixel уште подобар</string>
+    <string name="software_update_can_be_updated_header">Направете го %1$s уште подобар</string>
     <string name="software_update_detail_indication_1_update_available">Достапно е 1 ажурирање</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">Достапни се %1$d ажурирања</string>
     <string name="software_update_detail_indication_action_required">Потребно е дејство</string>
@@ -432,7 +432,7 @@
     <string name="software_update_entry_up_to_date_summary">Ажурирајте го вашиот Pixel редовно</string>
     <string name="software_update_pending_update_summary">Ажурирање во фаза на чекање</string>
     <string name="software_update_unknown_state_summary">Проверете подоцна</string>
-    <string name="software_update_up_to_date_header">Вашиот Pixel е ажуриран</string>
+    <string name="software_update_up_to_date_header">Вашиот %1$s е ажуриран</string>
     <string name="software_update_up_to_date_summary">Ажурирано</string>
     <string name="software_update_up_to_specific_date_summary">Ажурирано на %1$s</string>
     <string name="software_update_update_available_summary">Достапно е ажурирање</string>

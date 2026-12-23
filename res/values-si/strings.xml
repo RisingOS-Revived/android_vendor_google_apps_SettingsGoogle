@@ -424,7 +424,7 @@
     <string name="software_update_banner_checking">යාවත්කාලීන සඳහා පරීක්ෂා කරමින්…</string>
     <string name="software_update_banner_up_to_date">ඔබේ උපාංගය යාවත්කාලීනයි</string>
     <string name="software_update_banner_update_available">යාවත්කාලීන තිබේ</string>
-    <string name="software_update_can_be_updated_header">ඔබේ Pixel වඩාත් හොඳ කරන්න</string>
+    <string name="software_update_can_be_updated_header">ඔබේ %1$s වඩාත් හොඳ කරන්න</string>
     <string name="software_update_detail_indication_1_update_available">1 යාවත්කාලීනයක් ලබා ගත හැක</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">යාවත්කාලීන %1$dක් ලබා ගත හැක</string>
     <string name="software_update_detail_indication_action_required">ක්‍රියාමාර්ගය අවශ්‍යයි</string>
@@ -432,7 +432,7 @@
     <string name="software_update_entry_up_to_date_summary">ඔබේ Pixel යාවත්කාලීනව තබා ගන්න</string>
     <string name="software_update_pending_update_summary">යාවත්කාලීන කිරීම පොරොත්තු වේ</string>
     <string name="software_update_unknown_state_summary">පසුව නැවත උත්සාහ කරන්න</string>
-    <string name="software_update_up_to_date_header">ඔබේ Pixel යාවත්කාලීනයි</string>
+    <string name="software_update_up_to_date_header">ඔබේ %1$s යාවත්කාලීනයි</string>
     <string name="software_update_up_to_date_summary">යාවත්කාලිනයි</string>
     <string name="software_update_up_to_specific_date_summary">%1$s වෙත යාවත්කාලීන කර ඇත</string>
     <string name="software_update_update_available_summary">යාවත්කාලීනය ලබා ගත හැක</string>

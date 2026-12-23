@@ -424,7 +424,7 @@
     <string name="software_update_banner_checking">Po kontrollon për përditësime…</string>
     <string name="software_update_banner_up_to_date">Pajisja jote është e përditësuar</string>
     <string name="software_update_banner_update_available">Ofrohen përditësime</string>
-    <string name="software_update_can_be_updated_header">Bëje pajisjen tënde Pixel akoma më të mirë</string>
+    <string name="software_update_can_be_updated_header">Bëje pajisjen tënde %1$s akoma më të mirë</string>
     <string name="software_update_detail_indication_1_update_available">Ofrohet 1 përditësim</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">Ofrohen %1$d përditësime</string>
     <string name="software_update_detail_indication_action_required">Kërkohet veprim</string>
@@ -432,7 +432,7 @@
     <string name="software_update_entry_up_to_date_summary">Mbaje pajisjen tënde Pixel të përditësuar</string>
     <string name="software_update_pending_update_summary">Në pritje të përditësimit</string>
     <string name="software_update_unknown_state_summary">Kontrollo sërish më vonë</string>
-    <string name="software_update_up_to_date_header">Pajisja jote Pixel është e përditësuar</string>
+    <string name="software_update_up_to_date_header">Pajisja jote %1$s është e përditësuar</string>
     <string name="software_update_up_to_date_summary">I përditësuar</string>
     <string name="software_update_up_to_specific_date_summary">Përditësuar më %1$s</string>
     <string name="software_update_update_available_summary">Ofrohet një përditësim</string>

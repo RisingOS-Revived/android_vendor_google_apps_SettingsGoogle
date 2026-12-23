@@ -424,7 +424,7 @@
     <string name="software_update_banner_checking">Menyemak kemaskinian…</string>
     <string name="software_update_banner_up_to_date">Peranti anda telah dikemaskinikan</string>
     <string name="software_update_banner_update_available">Kemaskinian tersedia</string>
-    <string name="software_update_can_be_updated_header">Kemas kinikan Pixel anda</string>
+    <string name="software_update_can_be_updated_header">Kemas kinikan %1$s anda</string>
     <string name="software_update_detail_indication_1_update_available">1 kemaskinian tersedia</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d kemaskinian tersedia</string>
     <string name="software_update_detail_indication_action_required">Tindakan diperlukan</string>
@@ -432,7 +432,7 @@
     <string name="software_update_entry_up_to_date_summary">Pastikan Pixel anda telah dikemaskinikan</string>
     <string name="software_update_pending_update_summary">Kemaskinian belum selesai</string>
     <string name="software_update_unknown_state_summary">Semak lagi kemudian</string>
-    <string name="software_update_up_to_date_header">Pixel anda telah dikemaskinikan</string>
+    <string name="software_update_up_to_date_header">%1$s anda telah dikemaskinikan</string>
     <string name="software_update_up_to_date_summary">Terkini</string>
     <string name="software_update_up_to_specific_date_summary">Dikemaskinikan pada %1$s</string>
     <string name="software_update_update_available_summary">Kemaskinian tersedia</string>

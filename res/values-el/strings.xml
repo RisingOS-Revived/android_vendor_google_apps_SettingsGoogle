@@ -424,7 +424,7 @@
     <string name="software_update_banner_checking">Έλεγχος για ενημερώσεις…</string>
     <string name="software_update_banner_up_to_date">Η συσκευή σας είναι ενημερωμένη</string>
     <string name="software_update_banner_update_available">Διαθέσιμες ενημερώσεις</string>
-    <string name="software_update_can_be_updated_header">Κάντε το Pixel ακόμα καλύτερο</string>
+    <string name="software_update_can_be_updated_header">Κάντε το %1$s ακόμα καλύτερο</string>
     <string name="software_update_detail_indication_1_update_available">1 διαθέσιμη ενημέρωση</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d διαθέσιμες ενημερώσεις</string>
     <string name="software_update_detail_indication_action_required">Απαιτείται ενέργεια</string>
@@ -432,7 +432,7 @@
     <string name="software_update_entry_up_to_date_summary">Διατηρήστε ενημερωμένο το Pixel</string>
     <string name="software_update_pending_update_summary">Ενημέρωση σε εκκρεμότητα</string>
     <string name="software_update_unknown_state_summary">Ελέγξτε ξανά αργότερα</string>
-    <string name="software_update_up_to_date_header">Το Pixel είναι ενημερωμένο</string>
+    <string name="software_update_up_to_date_header">Το %1$s είναι ενημερωμένο</string>
     <string name="software_update_up_to_date_summary">Ενημερωμένο</string>
     <string name="software_update_up_to_specific_date_summary">Ενημερώθηκε %1$s</string>
     <string name="software_update_update_available_summary">Διαθέσιμη ενημέρωση</string>

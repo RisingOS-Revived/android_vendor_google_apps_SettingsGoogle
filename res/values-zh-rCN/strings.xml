@@ -424,7 +424,7 @@
     <string name="software_update_banner_checking">正在检查是否有更新…</string>
     <string name="software_update_banner_up_to_date">设备已是最新版本</string>
     <string name="software_update_banner_update_available">有可用更新</string>
-    <string name="software_update_can_be_updated_header">让您的 Pixel 更臻完善</string>
+    <string name="software_update_can_be_updated_header">让您的 %1$s 更臻完善</string>
     <string name="software_update_detail_indication_1_update_available">有 1 项可用更新</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">有 %1$d 项可用更新</string>
     <string name="software_update_detail_indication_action_required">需要采取行动</string>
@@ -432,7 +432,7 @@
     <string name="software_update_entry_up_to_date_summary">让您的 Pixel 升级到最新版本</string>
     <string name="software_update_pending_update_summary">待更新</string>
     <string name="software_update_unknown_state_summary">请稍后再回来查看</string>
-    <string name="software_update_up_to_date_header">您的 Pixel 已是最新版本</string>
+    <string name="software_update_up_to_date_header">您的 %1$s 已是最新版本</string>
     <string name="software_update_up_to_date_summary">已是最新版本</string>
     <string name="software_update_up_to_specific_date_summary">更新日期：%1$s</string>
     <string name="software_update_update_available_summary">有可用的更新</string>

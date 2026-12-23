@@ -424,7 +424,7 @@
     <string name="software_update_banner_checking">Tinitingnan kung may mga update…</string>
     <string name="software_update_banner_up_to_date">Up to date ang iyong device</string>
     <string name="software_update_banner_update_available">May mga available na update</string>
-    <string name="software_update_can_be_updated_header">Gawing mas mahusay pa ang iyong Pixel</string>
+    <string name="software_update_can_be_updated_header">Gawing mas mahusay pa ang iyong %1$s</string>
     <string name="software_update_detail_indication_1_update_available">May 1 update</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">May %1$d (na) update</string>
     <string name="software_update_detail_indication_action_required">Nangangailangan ng pagkilos</string>
@@ -432,7 +432,7 @@
     <string name="software_update_entry_up_to_date_summary">Panatilihing up to date ang iyong Pixel</string>
     <string name="software_update_pending_update_summary">Nakabinbing pag-update</string>
     <string name="software_update_unknown_state_summary">Tingnan ulit sa ibang pagkakataon</string>
-    <string name="software_update_up_to_date_header">Up to date ang iyong Pixel</string>
+    <string name="software_update_up_to_date_header">Up to date ang iyong %1$s</string>
     <string name="software_update_up_to_date_summary">Up to date</string>
     <string name="software_update_up_to_specific_date_summary">Na-update sa %1$s</string>
     <string name="software_update_update_available_summary">May update</string>

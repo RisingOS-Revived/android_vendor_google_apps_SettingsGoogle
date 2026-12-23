@@ -424,7 +424,7 @@
     <string name="software_update_banner_checking">Kontrola dostupnosti aktualizací…</string>
     <string name="software_update_banner_up_to_date">Zařízení je aktualizováno</string>
     <string name="software_update_banner_update_available">Jsou k dispozici aktualizace</string>
-    <string name="software_update_can_be_updated_header">Váš Pixel bude ještě lepší</string>
+    <string name="software_update_can_be_updated_header">Váš %1$s bude ještě lepší</string>
     <string name="software_update_detail_indication_1_update_available">Je dostupná 1 aktualizace</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">Jsou k dispozici aktualizace (%1$d)</string>
     <string name="software_update_detail_indication_action_required">Vyžadována akce</string>
@@ -432,7 +432,7 @@
     <string name="software_update_entry_up_to_date_summary">Mějte Pixel aktualizovaný</string>
     <string name="software_update_pending_update_summary">Čeká na aktualizaci</string>
     <string name="software_update_unknown_state_summary">Podívejte se sem později</string>
-    <string name="software_update_up_to_date_header">Telefon Pixel je aktuální</string>
+    <string name="software_update_up_to_date_header">Telefon %1$s je aktuální</string>
     <string name="software_update_up_to_date_summary">Aktuální</string>
     <string name="software_update_up_to_specific_date_summary">Aktualizováno %1$s</string>
     <string name="software_update_update_available_summary">K dispozici je aktualizace</string>

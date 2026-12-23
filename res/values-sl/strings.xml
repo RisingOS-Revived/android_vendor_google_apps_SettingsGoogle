@@ -424,7 +424,7 @@
     <string name="software_update_banner_checking">Iskanje posodobitev …</string>
     <string name="software_update_banner_up_to_date">Naprava je posodobljena</string>
     <string name="software_update_banner_update_available">Na voljo so posodobitve</string>
-    <string name="software_update_can_be_updated_header">Pixel lahko še izboljšate</string>
+    <string name="software_update_can_be_updated_header">%1$s lahko še izboljšate</string>
     <string name="software_update_detail_indication_1_update_available">Na voljo je ena posodobitev</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">Na voljo je toliko posodobitev: %1$d</string>
     <string name="software_update_detail_indication_action_required">Potrebno je ukrepanje</string>
@@ -432,7 +432,7 @@
     <string name="software_update_entry_up_to_date_summary">Poskrbite, da bo naprava Pixel posodobljena</string>
     <string name="software_update_pending_update_summary">Čakajoča posodobitev</string>
     <string name="software_update_unknown_state_summary">Preverite znova pozneje</string>
-    <string name="software_update_up_to_date_header">Naprava Pixel je posodobljena</string>
+    <string name="software_update_up_to_date_header">Naprava %1$s je posodobljena</string>
     <string name="software_update_up_to_date_summary">Posodobljeno</string>
     <string name="software_update_up_to_specific_date_summary">Posodobljeno na %1$s</string>
     <string name="software_update_update_available_summary">Na voljo je posodobitev</string>

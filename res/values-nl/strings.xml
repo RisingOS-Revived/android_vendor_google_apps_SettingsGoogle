@@ -424,7 +424,7 @@
     <string name="software_update_banner_checking">Checken op updates…</string>
     <string name="software_update_banner_up_to_date">Je apparaat is up-to-date</string>
     <string name="software_update_banner_update_available">Updates beschikbaar</string>
-    <string name="software_update_can_be_updated_header">Maak je Pixel nog beter</string>
+    <string name="software_update_can_be_updated_header">Maak je %1$s nog beter</string>
     <string name="software_update_detail_indication_1_update_available">1 update beschikbaar</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d updates beschikbaar</string>
     <string name="software_update_detail_indication_action_required">Actie vereist</string>
@@ -432,7 +432,7 @@
     <string name="software_update_entry_up_to_date_summary">Houd je Pixel up-to-date</string>
     <string name="software_update_pending_update_summary">Update in behandeling</string>
     <string name="software_update_unknown_state_summary">Check het later opnieuw</string>
-    <string name="software_update_up_to_date_header">Je Pixel is up-to-date</string>
+    <string name="software_update_up_to_date_header">Je %1$s is up-to-date</string>
     <string name="software_update_up_to_date_summary">Up-to-date</string>
     <string name="software_update_up_to_specific_date_summary">Geüpdatet op %1$s</string>
     <string name="software_update_update_available_summary">Update beschikbaar</string>

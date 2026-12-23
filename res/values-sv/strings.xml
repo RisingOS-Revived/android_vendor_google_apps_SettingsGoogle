@@ -424,7 +424,7 @@
     <string name="software_update_banner_checking">Kollar efter uppdateringar …</string>
     <string name="software_update_banner_up_to_date">Enheten är uppdaterad</string>
     <string name="software_update_banner_update_available">Uppdateringar är tillgängliga</string>
-    <string name="software_update_can_be_updated_header">Gör din Pixel ännu bättre</string>
+    <string name="software_update_can_be_updated_header">Gör din %1$s ännu bättre</string>
     <string name="software_update_detail_indication_1_update_available">Det finns en uppdatering</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">Det finns %1$d tillgängliga uppdateringar</string>
     <string name="software_update_detail_indication_action_required">Åtgärd krävs</string>
@@ -432,7 +432,7 @@
     <string name="software_update_entry_up_to_date_summary">Håll din Pixel uppdaterad</string>
     <string name="software_update_pending_update_summary">Väntande uppdatering</string>
     <string name="software_update_unknown_state_summary">Försök igen senare</string>
-    <string name="software_update_up_to_date_header">Din Pixel är uppdaterad</string>
+    <string name="software_update_up_to_date_header">Din %1$s är uppdaterad</string>
     <string name="software_update_up_to_date_summary">Uppdaterad</string>
     <string name="software_update_up_to_specific_date_summary">Uppdaterades %1$s</string>
     <string name="software_update_update_available_summary">Det finns en uppdatering</string>

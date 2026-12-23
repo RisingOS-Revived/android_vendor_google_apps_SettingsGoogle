@@ -424,7 +424,7 @@
     <string name="software_update_banner_checking">আপডেট আছে কিনা চেক করা হচ্ছে…</string>
     <string name="software_update_banner_up_to_date">আপনার ডিভাইস আপ-টু-ডেট আছে</string>
     <string name="software_update_banner_update_available">আপডেট উপলভ্য আছে</string>
-    <string name="software_update_can_be_updated_header">আপনার Pixel আরও ভালো করে তুলুন</string>
+    <string name="software_update_can_be_updated_header">আপনার %1$s আরও ভালো করে তুলুন</string>
     <string name="software_update_detail_indication_1_update_available">১টি আপডেট উপলভ্য</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$dটি আপডেট উপলভ্য</string>
     <string name="software_update_detail_indication_action_required">ব্যবস্থা নিতে হবে</string>
@@ -432,7 +432,7 @@
     <string name="software_update_entry_up_to_date_summary">আপনার Pixel আপ-টু-ডেট রাখুন</string>
     <string name="software_update_pending_update_summary">আপডেট পেন্ডিং আছে</string>
     <string name="software_update_unknown_state_summary">পরে আবার চেক করুন</string>
-    <string name="software_update_up_to_date_header">আপনার Pixel আপ-টু-ডেট রয়েছে</string>
+    <string name="software_update_up_to_date_header">আপনার %1$s আপ-টু-ডেট রয়েছে</string>
     <string name="software_update_up_to_date_summary">আপ-টু-ডেট</string>
     <string name="software_update_up_to_specific_date_summary">%1$s-এ আপডেট করা হয়েছে</string>
     <string name="software_update_update_available_summary">আপডেট উপলভ্য</string>

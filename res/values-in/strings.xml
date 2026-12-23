@@ -424,7 +424,7 @@
     <string name="software_update_banner_checking">Memeriksa update…</string>
     <string name="software_update_banner_up_to_date">Perangkat sudah menjalankan versi terbaru</string>
     <string name="software_update_banner_update_available">Update tersedia</string>
-    <string name="software_update_can_be_updated_header">Buat Pixel jadi lebih baik</string>
+    <string name="software_update_can_be_updated_header">Buat %1$s jadi lebih baik</string>
     <string name="software_update_detail_indication_1_update_available">1 update tersedia</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d update tersedia</string>
     <string name="software_update_detail_indication_action_required">Tindakan diperlukan</string>
@@ -432,7 +432,7 @@
     <string name="software_update_entry_up_to_date_summary">Pastikan versi Pixel Anda selalu yang terbaru</string>
     <string name="software_update_pending_update_summary">Update tertunda</string>
     <string name="software_update_unknown_state_summary">Periksa lagi nanti</string>
-    <string name="software_update_up_to_date_header">Software Pixel Anda sudah yang terbaru</string>
+    <string name="software_update_up_to_date_header">Software %1$s Anda sudah yang terbaru</string>
     <string name="software_update_up_to_date_summary">Terbaru</string>
     <string name="software_update_up_to_specific_date_summary">Diupdate %1$s</string>
     <string name="software_update_update_available_summary">Update tersedia</string>
