@@ -7,8 +7,8 @@ package com.google.android.settings.wifi.dpp
 import android.os.Bundle
 import android.view.View
 import androidx.fragment.app.FragmentManager
-import com.android.settings.R
 import com.android.settings.wifi.dpp.WifiDppQrCodeGeneratorFragment
+import com.google.android.settings.R
 
 class WifiDppQrCodeGeneratorFragmentGoogleImpl : WifiDppQrCodeGeneratorFragment() {
 
