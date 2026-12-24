@@ -6,86 +6,8 @@
     <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
     <string name="owner_info_settings_edit_text_hint">ဥပမာ- Joe ၏ Pixel</string>
 
-    <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
-    <string name="security_settings_face_preference_summary_none">မျက်နှာပြ စနစ်ထည့်သွင်းရန် တို့ပါ</string>
-
-    <!-- Introduction detail message shown in face education [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_education_message">နောက်စာမျက်နှာတွင် သင့်မျက်နှာ၏ ရှုထောင့်ပေါင်းစုံကို ရိုက်ယူရန် သင့်ဦးခေါင်းကို လှည့်ပါ</string>
-
-    <!-- Button shown which shows accessibility toggles for face enrollment when clicked. [CHAR LIMIT=32] -->
-    <string name="security_settings_face_enroll_introduction_accessibility">မျက်လုံးအားနည်း၊ ခေါင်းသိပ်မလှုပ်နိုင်သူအတွက်</string>
-
-    <!-- Message shown for a toggle which when enabled, allows the user to enroll using a simpler flow for accessibility [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_introduction_accessibility_vision">မျက်လုံးများ ဖွင့်ထားရန် လိုအပ်သည်</string>
-
-    <!-- Title of a section on the face enrollment introduction page that provides additional information. [CHAR LIMIT=40] -->
-    <string name="security_settings_face_enroll_introduction_info_title">သတိပြုရန်</string>
-
-    <!-- Message on the face enrollment introduction page that provides information about glasses. [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_introduction_info_glasses">မျက်မှန် (သို့) အရောင်အနည်းငယ်ပါသည့် နေကာမျက်မှန်များ သုံးနိုင်သည်။</string>
-
-    <!-- Message on the face enrollment introduction page that provides information about glasses when asking for parental consent. [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_introduction_info_consent_glasses">သင့်ကလေးသည် မျက်မှန်တပ်လေ့ရှိသူဖြစ်လျှင် စနစ်ထည့်သွင်းစဉ်တွင် မျက်မှန်တပ်ထားနိုင်သည်။</string>
-
-    <!-- Title of a section on the face enrollment introduction page that explains how face unlock works. [CHAR LIMIT=40] -->
-    <string name="security_settings_face_enroll_introduction_how_title">အလုပ်လုပ်ပုံ</string>
-
-    <!-- Title of a section on the face enrollment introduction page that explains privacy controls for face unlock. [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_introduction_control_title">သင့်ထိန်းချုပ်မှုအောက်တွင် ရှိပါသည်</string>
-
-    <!-- Title of a section on the face enrollment introduction page that explains privacy controls for face unlock when asking for parental consent. [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_introduction_control_consent_title">သင်နှင့် သင့်ကလေး၏ ထိန်းချုပ်မှုအောက်တွင် ရှိပါသည်</string>
-
-    <!-- Message shown in face enrollment dialog once enrollment is completed -->
-    <string name="security_settings_face_enroll_finish_title">အဆင်ပြေပါသည်။</string>
-
-    <!-- Button text to exit face wizard after everything is done [CHAR LIMIT=15] -->
-    <string name="security_settings_face_enroll_done">ပြီးပြီ</string>
-
-    <!-- Description shown on face settings page. -->
-    <string name="security_settings_face_description">ပိုမိုအဆင်ပြေရန်အတွက် နှာခေါင်းစည်းတပ်ထားချိန် (သို့) မှောင်သောနေရာသို့ ရောက်နေချိန်တွင် အရန်နည်းလမ်းအဖြစ် သုံးရန် ‘လက်ဗွေသုံး လော့ခ်ဖွင့်ခြင်း’ စနစ်ထည့်သွင်းပါ။ \n\nသင့်မျက်နှာကို စက်ပေါ်တွင်သာ သိမ်းထားပြီး Google သို့ ဘယ်တော့မှ မပို့ပါ။</string>
-
-    <!-- Title shown for menu item that launches fingerprint settings or enrollment [CHAR LIMIT=50] -->
-    <string name="security_settings_fingerprint_preference_title">Nexus Imprint</string>
-
-    <!-- Title shown for work menu item that launches fingerprint settings or enrollment [CHAR LIMIT=50] -->
-    <string name="security_settings_work_fingerprint_preference_title">အလုပ်အတွက် Pixel Imprint</string>
-
-    <!-- message shown in summary field when no fingerprints are registered -->
-    <string name="security_settings_fingerprint_preference_summary_none">လက်ဗွေစနစ် ထည့်သွင်းရန် တို့ပါ</string>
-
-    <!-- Introduction title shown in fingerprint enrollment to introduce the fingerprint feature, when fingerprint unlock is disabled by device admin [CHAR LIMIT=40] -->
-    <string name="security_settings_fingerprint_enroll_introduction_title_unlock_disabled">Nexus Imprint ဖြင့် ဖွင့်ပါ</string>
-
-    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard. [CHAR LIMIT=NONE]-->
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_2">Pixel Imprint က သင်ဖြစ်ကြောင်း အတည်ပြုရန် သင့်လက်ဗွေ၏ သီးခြားနမူနာတစ်ခုကို ပြုလုပ်သည်။ စနစ်ထည့်သွင်းနေစဉ် ဤလက်ဗွေနမူနာကို ပြုလုပ်ရန်အတွက် သင့်လက်ဗွေကို ရှုထောင့်အမျိုးမျိုးမှ ပုံများရိုက်ကူးမည်။</string>
-
-    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard when asking for parental consent. [CHAR LIMIT=NONE]-->
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_2">Pixel Imprint က သင့်ကလေးကို သူဖြစ်ကြောင်း အတည်ပြုရန်အတွက် သူ့လက်ဗွေ၏ သီးခြားနမူနာတစ်ခုကို ပြုလုပ်သည်။ စနစ်ထည့်သွင်းနေစဉ် ဤလက်ဗွေနမူနာကို ပြုလုပ်ရန်အတွက် သူ့လက်ဗွေကို ရှုထောင့်အမျိုးမျိုးမှ ပုံများရိုက်ကူးမည်။</string>
-
-    <!-- Introduction detail message shown in fingerprint enrollment introduction to learn more about fingerprint [CHAR LIMIT=NONE]-->
-    <string name="security_settings_fingerprint_v2_enroll_introduction_message_learn_more">Pixel လက်ဗွေသုံး လော့ခ်ဖွင့်ခြင်းအကြောင်း ဤတွင်ပိုမိုလေ့လာနိုင်သည်- &lt;a href=\'http://g.co/pixel/fingerprintunlock\'&gt;g.co/pixel/fingerprintunlock&lt;/a&gt;</string>
-
-    <!-- Message shown in summary field of biometric settings. [CHAR LIMIT=66] -->
-    <string name="security_settings_biometric_preference_summary_none_enrolled">စနစ်ထည့်သွင်းရန် တို့ပါ</string>
-
     <!-- Summary for the private space account login error screen. [CHAR LIMIT=NONE] -->
     <string name="private_space_retry_summary">သင့်သီးသန့်နေရာကို အသုံးပြုရန် Google Account သို့ လက်မှတ်ထိုးဝင်ပါ</string>
-
-    <!-- Title for suggested actions for settings up a fingerprint lock [CHAR LIMIT=46] -->
-    <string name="suggested_fingerprint_lock_settings_title">Pixel Imprint ကို သုံးပါ</string>
-
-    <!-- Title for preference that guides the user through creating a backup unlock pattern for fingerprint [CHAR LIMIT=45]-->
-    <string name="fingerprint_unlock_set_unlock_pattern">Nexus Imprint + ပုံစံ</string>
-
-    <!-- Title for preference that guides the user through creating a backup unlock PIN for fingerprint [CHAR LIMIT=45]-->
-    <string name="fingerprint_unlock_set_unlock_pin">Nexus Imprint + ပင်နံပါတ်</string>
-
-    <!-- Title for preference that guides the user through creating a backup unlock password for fingerprint [CHAR LIMIT=45]-->
-    <string name="fingerprint_unlock_set_unlock_password">Nexus Imprint + စကားဝှက်</string>
-
-    <!-- Title for preference that guides the user to skip fingerprint setup [CHAR LIMIT=60]-->
-    <string name="fingerprint_unlock_skip_fingerprint">Nexus Imprint မလုပ်ဘဲ ရှေ့ဆက်ရန်</string>
 
     <!-- Summary text for the subscription preference. [CHAR LIMIT=NONE] -->
     <string name="wifi_subscription_summary">OpenRoaming စာရင်းသွင်းမှုကို ကြည့်ရန် သို့မဟုတ် ပြောင်းရန်</string>
@@ -114,9 +36,6 @@
     <!-- List of synonyms used in the settings search bar to find the “TalkBack”. [CHAR LIMIT=NONE] -->
     <string name="keywords_talkback">ဖန်သားပြင်ဖတ် အက်ပ်၊ အသံ ထွက်ပေးမှု၊ နောက်ခံစကားပြော၊ အသံ အကူအညီ၊ မျက်မမြင်၊ အမြင်အာရုံချို့တဲ့ခြင်း၊ TTS၊ စာမှ စကားသို့၊ အသံထွက် အကြံပြုချက်</string>
 
-    <!-- List of synonyms used in the settings search bar to find the “Live Caption”. [CHAR LIMIT=NONE] -->
-    <string name="keywords_live_caption">စာတန်းများ၊ စာတန်းများ၊ CC၊ Live Transcribe၊ နားလေးခြင်း၊ နားမကြားခြင်း၊ CART၊ စကားမှ စာသို့၊ စာတန်းထိုးများ</string>
-
     <!-- List of synonyms used in the settings search bar to find the “Live Transcribe”. [CHAR LIMIT=NONE] -->
     <string name="keywords_live_transcribe">စာတန်းများ၊ စာတန်းများ၊ CC၊ တိုက်ရိုက်စာတန်း၊ နားလေးခြင်း၊ အကြားအာရုံဆုံးရှုံးခြင်း၊ CART၊ စကားမှ စာသို့၊ စာတန်းထိုးများ</string>
 
@@ -137,21 +56,6 @@
 
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">အသံ၊ အသံဖြင့် ထိန်းချုပ်ရန်၊ မော်တာ၊ လက်၊ မိုက်၊ မိုက်ခရိုဖုန်း၊ နှုတ်တိုက်ချပေးခြင်း၊ စကားပြောခြင်း၊ ထိန်းချုပ်ခြင်း</string>
-
-    <!-- Activity title for App Fuel Gauge summary -->
-    <string name="power_usage_summary_title">ဘက်ထရီ၊ အားသွင်းခြင်း</string>
-
-    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
-    <string name="battery_advance_info">အနှစ်ချုပ်</string>
-    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
-    <string name="battery_advance_info_for_slot">%s အတွက် အနှစ်ချုပ်</string>
-    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
-    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">AI-ထုတ်လုပ်သော အကြောင်းအရာ</a></string>
-    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
-    <string name="battery_advance_info_menu">ဘက်ထရီအသုံးပြုမှု အနှစ်ချုပ်များ</string>
-
-    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">ဖုန်းအားသွင်းထားစဉ် ဘက်ထရီ အသုံးပြုမှုနှင့် အသုံးပြုချိန်တို့ကို မတိုင်းတာပါ။\nပုံမှန်ဘက်ထရီသက်တမ်းကို သင်၏ နောက်ဆုံး ၁၄ ရက်တာ လုပ်ဆောင်ချက်ပေါ် အခြေခံ၍ တွက်ချက်သည်။\nစနစ်အက်ပ်များသည် သင့် Pixel အတွက် မရှိမဖြစ်လိုအပ်သော ဆော့ဖ်ဝဲဖြစ်ပြီး ပိတ်၍မရပါ။ ရိုးရှင်းစေရန် အနှစ်ချုပ်များတွင် သင်သုံးလေ့ရှိသော အက်ပ်များသာ ပါဝင်သည်။</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">\'အလိုက်သင့် ဘက်ထရီအားထိန်း\' ကို ဖွင့်ပါ</string>
@@ -174,9 +78,6 @@
     <!-- Help text if battery is not present. [CHAR LIMIT=NONE] -->
     <string name="battery_missing_link_message">ပိုလေ့လာရန်</string>
 
-    <!-- Summary text of the "back up data" setting -->
-    <string name="backup_data_summary">Google ဆာဗာများသို့ အက်ပ်ဒေတာ၊ Wi-Fi စကားဝှက်များနှင့် အခြားဆက်တင်များကို အရန်ကူးယူပါ</string>
-
     <!-- Dialog title for confirmation to erase full backup data from server -->
     <string name="fullbackup_erase_dialog_message">စက်ပစ္စည်းဒေတာများ (Wi-Fi စကားဝှက်များနှင့် ခေါ်ဆိုမှုမှတ်တမ်း) နှင့် အက်ပ်ဒေတာများ (အက်ပ်များမှ သိမ်းဆည်းလိုက်သည့် ဆက်တင်များနှင့် ဖိုင်များ) ကိုအရန်ကူးယူထားခြင်းမှ ရပ်တန့်ပြီး Google Drive ပေါ်ရှိ မိတ္တူများအားလုံးကို ဖျက်မလား။</string>
 
@@ -190,9 +91,6 @@
 
     <!-- Summary for sound settings, explaining a few important settings under it [CHAR LIMIT=NONE]-->
     <string name="sound_dashboard_summary">အသံအတိုးအကျယ်၊ ထိတွေ့တုံ့ပြန်မှု</string>
-
-    <!-- Permissions usage summary, which describes what the permissions usage does [CHAR LIMIT=NONE] -->
-    <string name="permissions_usage_summary">အက်ပ်နှင့် AI လက်ထောက် လုပ်ဆောင်ချက်</string>
 
     <!-- Title of one of the choices in a dialog (with title defined in usb_use) that lets the user
          select what the USB connection for this device should be used for. This choice

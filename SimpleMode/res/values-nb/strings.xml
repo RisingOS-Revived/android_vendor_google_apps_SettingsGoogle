@@ -6,7 +6,6 @@
     <string name="simple_mode_description">Øk tekst- og ikonstørrelsen, gjør layouten enklere, og legg til navigeringsknapper. LINK_BEGINFinn ut mer om Enkel visning.LINK_END</string>
     <string name="simple_mode_off_summary">Av / Forenkle skjermlayouten og gjør teksten lettere å lese</string>
     <string name="simple_mode_on_summary">På / Forenkle skjermlayouten og gjør teksten enklere å lese</string>
-    <string name="simple_mode_summary">Gjør tekst mer lesbar og forenkle skjermlayout og navigering</string>
     <string name="simple_mode_suw_description">For et renere design og enkel innføring kan Pixel automatisk laste ned nødvendige apper og moduler, optimalisere skjermoppsett, justere skrifttype med mer</string>
     <string name="simple_mode_suw_done_button">Ferdig</string>
     <string name="simple_mode_switch_title">Bruk enkel visning</string>

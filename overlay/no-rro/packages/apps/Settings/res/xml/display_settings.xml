@@ -181,12 +181,6 @@
             settings:requiresConfig="@*lineageos.platform:bool/config_enableLiveDisplay"
             settings:requiresFeature="lineagehardware:FEATURE_DISPLAY_MODES" />
 
-        <Preference
-            android:key="display_comfort_filters_entry"
-            android:title="@string/comfort_filters_entry_title"
-            android:fragment="com.google.android.settings.display.comfortfilters.ui.ComfortFiltersFragment"
-            settings:keywords="@string/keywords_comfort_filters"
-            settings:controller="com.google.android.settings.display.comfortfilters.ui.ComfortFiltersEntryPreferenceController"/>
 
         <Preference
             android:fragment="com.android.settings.display.ColorContrastFragment"
@@ -197,19 +191,6 @@
             settings:searchable="true"/>
     </PreferenceCategory>
 
-    <PreferenceCategory
-        android:key="category_touch"
-        android:title="@string/touch_category_title"
-        android:order="-160">
-
-        <Preference
-            android:key="touch_sensitivity_settings_page"
-            android:title="@string/touch_sensitivity_settings_title"
-            android:summary="@string/touch_sensitivity_settings_summary"
-            android:fragment="com.google.android.settings.touch.TouchSensitivitySettings"
-            settings:keywords="@string/keywords_touch_sensitivity_settings"
-            settings:controller="com.google.android.settings.touch.TouchSensitivitySettingsPreferenceController"/>
-    </PreferenceCategory>
 
     <PreferenceCategory
         android:key="category_other"
@@ -261,12 +242,6 @@
             android:fragment="com.android.settings.display.refreshrate.ScreenRefreshRateFragment"
             settings:controller="com.android.settings.display.refreshrate.ScreenRefreshRateController"/>
 
-        <SwitchPreferenceCompat
-            android:key="robust_open_close_detection"
-            android:title="@string/robust_open_close_detection_title"
-            android:summary="@string/robust_open_close_detection_description"
-            settings:keywords="@string/keywords_robust_open_close_detection"
-            settings:controller="com.google.android.settings.robustopenclosedetection.RobustOpenCloseDetectionPreferenceController"/>
 
         <SwitchPreferenceCompat
             android:key="show_operator_name"

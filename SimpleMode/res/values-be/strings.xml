@@ -6,7 +6,6 @@
     <string name="simple_mode_description">Гэты набор налад дазваляе павялічыць памер тэксту і значкоў, спрасціць дызайн і дадаць кнопкі навігацыі. LINK_BEGINДаведацца больш пра просты рэжым.LINK_END</string>
     <string name="simple_mode_off_summary">Выключана – спрасціць макет экрана і зрабіць тэкст больш зручным для чытання</string>
     <string name="simple_mode_on_summary">Уключана – спрасціць макет экрана і зрабіць тэкст больш зручным для чытання</string>
-    <string name="simple_mode_summary">Павышаная разборлівасць тэксту, спрошчаная кампаноўка экрана і навігацыя</string>
     <string name="simple_mode_suw_description">Для больш зручнага дызайну і простай інтэграцыі Pixel можа аўтаматычна спампоўваць важныя праграмы і віджэты, аптымізаваць макет экрана, рэгуляваць шрыфт і многае іншае</string>
     <string name="simple_mode_suw_done_button">Гатова</string>
     <string name="simple_mode_switch_title">Выкарыстоўваць просты рэжым</string>

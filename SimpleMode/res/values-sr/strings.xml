@@ -6,7 +6,6 @@
     <string name="simple_mode_description">Повећајте величину текста и икона, поједноставите изглед и додајте дугмад за навигацију. LINK_BEGINСазнајте више о jедноставном приказу.LINK_END</string>
     <string name="simple_mode_off_summary">Искључено / Поједностављује изглед екрана и олакшава читање текста</string>
     <string name="simple_mode_on_summary">Укључено / Поједностављује изглед екрана и олакшава читање текста</string>
-    <string name="simple_mode_summary">Побољшајте читљивост текста, поједноставите изглед екрана и кретање по њему</string>
     <string name="simple_mode_suw_description">За прегледнији дизајн и једноставну припрему, Pixel може аутоматски да преузме неопходне апликације и виџете, оптимизује изглед екрана, прилагоди фонт и друго</string>
     <string name="simple_mode_suw_done_button">Готово</string>
     <string name="simple_mode_switch_title">Користи једноставан приказ</string>

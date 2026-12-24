@@ -6,89 +6,8 @@
     <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
     <string name="owner_info_settings_edit_text_hint">উদাহরণ, সুমনের Pixel</string>
 
-    <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
-    <string name="security_settings_face_preference_summary_none">ফেস সেট-আপ করতে ট্যাপ করুন</string>
-
-    <!-- Introduction detail message shown in face education [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_education_message">পরের স্ক্রিনে, সবদিক থেকে আপনার ফেসের ছবি তুলতে আপনার মাথাটি ঘোরান</string>
-
-    <!-- Button shown which shows accessibility toggles for face enrollment when clicked. [CHAR LIMIT=32] -->
-    <string name="security_settings_face_enroll_introduction_accessibility">সীমিত দৃষ্টিশক্তি থাকা বা মাথা ঘোরাতে না পারা ব্যক্তিদের জন্য সেট-আপ</string>
-
-    <!-- Message shown for a toggle which when enabled, allows the user to enroll using a simpler flow for accessibility [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_introduction_accessibility_vision">চোখ খোলা থাকা জরুরী</string>
-
-    <!-- Title of a section on the face enrollment introduction page that provides additional information. [CHAR LIMIT=40] -->
-    <string name="security_settings_face_enroll_introduction_info_title">মনে রাখবেন</string>
-
-    <!-- Message on the face enrollment introduction page that provides information about glasses. [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_introduction_info_glasses">চশমা বা হালকা আভাযুক্ত সানগ্লাস ব্যবহার করা যেতে পারে।</string>
-
-    <!-- Message on the face enrollment introduction page that provides information about glasses when asking for parental consent. [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_introduction_info_consent_glasses">সাধারণত আপনার সন্তান চশমা পরলে, সেটআপ করার সময়ও সেটি পরতে পারে।</string>
-
-    <!-- Title of a section on the face enrollment introduction page that explains how face unlock works. [CHAR LIMIT=40] -->
-    <string name="security_settings_face_enroll_introduction_how_title">এটি কীভাবে কাজ করে</string>
-
-    <!-- Title of a section on the face enrollment introduction page that explains privacy controls for face unlock. [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_introduction_control_title">নিয়ন্ত্রণ আপনার হাতেই রয়েছে</string>
-
-    <!-- Title of a section on the face enrollment introduction page that explains privacy controls for face unlock when asking for parental consent. [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_introduction_control_consent_title">আপনি ও আপনার সন্তান এটি নিয়ন্ত্রণ করছেন</string>
-
-    <!-- Dialog message for dialog which shows when face cannot be enrolled due to being idle too long. -->
-    <string name="security_settings_face_enroll_error_timeout_dialog_message">ফেস এনরোল করার সময়সীমায় পৌঁছে গেছেন। আবার চেষ্টা করে দেখুন।</string>
-
-    <!-- Dialog message for dialog which shows when face cannot be enrolled due to an internal error or face can't be read. -->
-    <string name="security_settings_face_enroll_error_generic_dialog_message">ফেস এনরোল করা যায়নি।</string>
-
-    <!-- Message shown in face enrollment dialog once enrollment is completed -->
-    <string name="security_settings_face_enroll_finish_title">ঠিক আছে!</string>
-
-    <!-- Description shown on face settings page. -->
-    <string name="security_settings_face_description">আপনি মাস্ক পরে অথবা অন্ধকার কোনও জায়গায় থাকাকালীন, বাড়তি সুবিধা পাওয়ার জন্য ব্যাক-আপ হিসেবে ফিঙ্গারপ্রিন্ট আনলক সেট-আপ করুন।\n\nআপনার ফেস, ডিভাইসে সেভ করা থাকে এবং কখনই তা Google-এর কাছে পাঠানো হয় না।</string>
-
-    <!-- Title shown for menu item that launches fingerprint settings or enrollment [CHAR LIMIT=50] -->
-    <string name="security_settings_fingerprint_preference_title">Nexus Imprint</string>
-
-    <!-- Title shown for work menu item that launches fingerprint settings or enrollment [CHAR LIMIT=50] -->
-    <string name="security_settings_work_fingerprint_preference_title">অফিসের জন্য \'Pixel Imprint\'</string>
-
-    <!-- message shown in summary field when no fingerprints are registered -->
-    <string name="security_settings_fingerprint_preference_summary_none">ফিঙ্গারপ্রিন্ট সেট-আপ করার জন্য ট্যাপ করুন</string>
-
-    <!-- Introduction title shown in fingerprint enrollment to introduce the fingerprint feature, when fingerprint unlock is disabled by device admin [CHAR LIMIT=40] -->
-    <string name="security_settings_fingerprint_enroll_introduction_title_unlock_disabled">Nexus Imprint দিয়ে আনলক করুন</string>
-
-    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard. [CHAR LIMIT=NONE]-->
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_2">আপনার পরিচয় যাচাই করার জন্য Pixel Imprint আপনার ফিঙ্গারপ্রিন্টের একটি অনন্য মডেল তৈরি করে। সেটআপ করার সময় ফিঙ্গারপ্রিন্ট মডেলটি তৈরি করার জন্য, বিভিন্ন দিক থেকে আপনাকে ফিঙ্গারপ্রিন্টের ছবি নিতে হবে।</string>
-
-    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard when asking for parental consent. [CHAR LIMIT=NONE]-->
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_2">আপনার সন্তানের পরিচয় যাচাই করার জন্য Pixel Imprint তার ফিঙ্গারপ্রিন্টের একটি অনন্য মডেল তৈরি করে। সেটআপ করার সময় এই ফিঙ্গারপ্রিন্ট মডেল তৈরি করার জন্য, বিভিন্ন দিক থেকে তার ফিঙ্গারপ্রিন্টের ছবি নিতে হবে।</string>
-
-    <!-- Introduction detail message shown in fingerprint enrollment introduction to learn more about fingerprint [CHAR LIMIT=NONE]-->
-    <string name="security_settings_fingerprint_v2_enroll_introduction_message_learn_more">এই লিঙ্ক থেকে ফিঙ্গারপ্রিন্টের সাহায্যে Pixel আনলক করা সম্পর্কে আরও জানুন: &lt;a href=\'http://g.co/pixel/fingerprintunlock\'&gt;g.co/pixel/fingerprintunlock&lt;/a&gt;.</string>
-
-    <!-- Message shown in summary field of biometric settings. [CHAR LIMIT=66] -->
-    <string name="security_settings_biometric_preference_summary_none_enrolled">সেট-আপ করতে ট্যাপ করুন</string>
-
     <!-- Summary for the private space account login error screen. [CHAR LIMIT=NONE] -->
     <string name="private_space_retry_summary">আপনার প্রাইভেট স্পেসের সাথে ব্যবহার করতে Google অ্যাকাউন্টে সাইন-ইন করুন</string>
-
-    <!-- Title for suggested actions for settings up a fingerprint lock [CHAR LIMIT=46] -->
-    <string name="suggested_fingerprint_lock_settings_title">Pixel Imprint ব্যবহার করুন</string>
-
-    <!-- Title for preference that guides the user through creating a backup unlock pattern for fingerprint [CHAR LIMIT=45]-->
-    <string name="fingerprint_unlock_set_unlock_pattern">Nexus Imprint + প্যাটার্ন</string>
-
-    <!-- Title for preference that guides the user through creating a backup unlock PIN for fingerprint [CHAR LIMIT=45]-->
-    <string name="fingerprint_unlock_set_unlock_pin">Nexus Imprint + পিন</string>
-
-    <!-- Title for preference that guides the user through creating a backup unlock password for fingerprint [CHAR LIMIT=45]-->
-    <string name="fingerprint_unlock_set_unlock_password">Nexus Imprint + পাসওয়ার্ড</string>
-
-    <!-- Title for preference that guides the user to skip fingerprint setup [CHAR LIMIT=60]-->
-    <string name="fingerprint_unlock_skip_fingerprint">Nexus Imprint ছাড়াই চালিয়ে যান</string>
 
     <!-- Summary text for the subscription preference. [CHAR LIMIT=NONE] -->
     <string name="wifi_subscription_summary">OpenRoaming সাবস্ক্রিপশন দেখুন বা পরিবর্তন করুন</string>
@@ -117,9 +36,6 @@
     <!-- List of synonyms used in the settings search bar to find the “TalkBack”. [CHAR LIMIT=NONE] -->
     <string name="keywords_talkback">স্ক্রিন রিডার, ভয়েস ওভার, ভয়েসওভার, ভয়েস সহায়তা, দৃষ্টিহীন, কম দৃষ্টি, TTS, টেক্সট টু স্পিচ, পড়ে শোনানো</string>
 
-    <!-- List of synonyms used in the settings search bar to find the “Live Caption”. [CHAR LIMIT=NONE] -->
-    <string name="keywords_live_caption">ক্যাপশন, ক্লোজড ক্যাপশন, CC, লাইভ ট্রানস্ক্রাইব, আংশিক বধির, শুনতে না পাওয়া, সিএআরটি, স্পিচ টু টেক্সট, সাবটাইটেল</string>
-
     <!-- List of synonyms used in the settings search bar to find the “Live Transcribe”. [CHAR LIMIT=NONE] -->
     <string name="keywords_live_transcribe">ক্যাপশন, ক্লোজড ক্যাপশন, CC, লাইভ ক্যাপশন, কম শুনতে পাওয়া, শুনতে সমস্যা হওয়া, CART, স্পিচ টু টেক্সট, সাবটাইটেল</string>
 
@@ -140,21 +56,6 @@
 
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">ভয়েস, ভয়েস কন্ট্রোল, মোটর, হাত, মাইক, মাইক্রোফোন, ডিকটেশন, কথা বলা, কন্ট্রোল</string>
-
-    <!-- Activity title for App Fuel Gauge summary -->
-    <string name="power_usage_summary_title">ব্যাটারি ও চার্জিং</string>
-
-    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
-    <string name="battery_advance_info">সারাংশ</string>
-    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
-    <string name="battery_advance_info_for_slot">%s-এর সারাংশ</string>
-    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
-    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">AI-জেনারেটেড কন্টেন্ট</a></string>
-    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
-    <string name="battery_advance_info_menu">ব্যাটারি ব্যবহারের সারসংক্ষেপ</string>
-
-    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">ফোন চার্জ হওয়ার সময় ব্যাটারির ব্যবহার ও স্ক্রিন টাইম পরিমাপ করা হয় না।\nআপনার গত ১৪ দিনের অ্যাক্টিভিটির উপর ভিত্তি করে সাধারণত ব্যাটারির আয়ু কতক্ষণ হতে পারে তা হিসেব করা হয়।\nসিস্টেম অ্যাপ আপনার Pixel-এর জন্য প্রয়োজনীয় সফ্টওয়্যার এবং তা বন্ধ করা যায় না। সহজ করে বললে, সারসংক্ষেপে শুধুমাত্র আপনার অ্যাক্টিভভাবে ব্যবহার করা অ্যাপ অন্তর্ভুক্ত থাকে।</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">অ্যাডাপটিভ ব্যাটারি চালু করুন</string>
@@ -177,9 +78,6 @@
     <!-- Help text if battery is not present. [CHAR LIMIT=NONE] -->
     <string name="battery_missing_link_message">আরও জানুন</string>
 
-    <!-- Summary text of the "back up data" setting -->
-    <string name="backup_data_summary">অ্যাপ্লিকেশান ডেটা, ওয়াই-ফাই পাসওয়ার্ড, এবং অন্যান্য সেটিংস Google সার্ভারে ব্যাকআপ নিন</string>
-
     <!-- Dialog title for confirmation to erase full backup data from server -->
     <string name="fullbackup_erase_dialog_message">ডিভাইস ডেটা (যেমন ওয়াই-ফাই এর পাসওয়ার্ড এবং কলের ইতিহাস) এবং অ্যাপ্লিকেশন ডেটা (যেমন অ্যাপ্লিকেশনগুলির দ্বারা সেভ করা সেটিংস এবং ফাইলগুলি) এর ব্যাক-আপ নেওয়া বন্ধ করবেন, তার সাথে Google ড্রাইভে সমস্ত কপি মুছবেন?</string>
 
@@ -193,9 +91,6 @@
 
     <!-- Summary for sound settings, explaining a few important settings under it [CHAR LIMIT=NONE]-->
     <string name="sound_dashboard_summary">ভলিউম ও হ্যাপটিক</string>
-
-    <!-- Permissions usage summary, which describes what the permissions usage does [CHAR LIMIT=NONE] -->
-    <string name="permissions_usage_summary">অ্যাপ ও AI অ্যাসিস্ট্যান্ট সংক্রান্ত অ্যাক্টিভিটি</string>
 
     <!-- Title of one of the choices in a dialog (with title defined in usb_use) that lets the user
          select what the USB connection for this device should be used for. This choice

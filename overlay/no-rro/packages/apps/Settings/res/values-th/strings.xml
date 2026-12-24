@@ -6,86 +6,8 @@
     <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
     <string name="owner_info_settings_edit_text_hint">เช่น Pixel ของสมชาย</string>
 
-    <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
-    <string name="security_settings_face_preference_summary_none">แตะเพื่อตั้งค่าใบหน้า</string>
-
-    <!-- Introduction detail message shown in face education [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_education_message">ในหน้าจอถัดไป ให้หมุนศีรษะเพื่อจับภาพใบหน้าทุกมุม</string>
-
-    <!-- Button shown which shows accessibility toggles for face enrollment when clicked. [CHAR LIMIT=32] -->
-    <string name="security_settings_face_enroll_introduction_accessibility">ตั้งค่าสำหรับผู้มีข้อจำกัดด้านการมองเห็นหรือการขยับศีรษะ</string>
-
-    <!-- Message shown for a toggle which when enabled, allows the user to enroll using a simpler flow for accessibility [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_introduction_accessibility_vision">ต้องลืมตา</string>
-
-    <!-- Title of a section on the face enrollment introduction page that provides additional information. [CHAR LIMIT=40] -->
-    <string name="security_settings_face_enroll_introduction_info_title">โปรดทราบ</string>
-
-    <!-- Message on the face enrollment introduction page that provides information about glasses. [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_introduction_info_glasses">สวมแว่นตาหรือแว่นกันแดดที่มีเลนส์สีอ่อนได้</string>
-
-    <!-- Message on the face enrollment introduction page that provides information about glasses when asking for parental consent. [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_introduction_info_consent_glasses">หากบุตรหลานสวมแว่นตาเป็นปกติ ก็สวมไว้ระหว่างการตั้งค่าได้</string>
-
-    <!-- Title of a section on the face enrollment introduction page that explains how face unlock works. [CHAR LIMIT=40] -->
-    <string name="security_settings_face_enroll_introduction_how_title">วิธีการทำงาน</string>
-
-    <!-- Title of a section on the face enrollment introduction page that explains privacy controls for face unlock. [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_introduction_control_title">คุณควบคุมได้</string>
-
-    <!-- Title of a section on the face enrollment introduction page that explains privacy controls for face unlock when asking for parental consent. [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_introduction_control_consent_title">คุณและบุตรหลานจะเป็นผู้ควบคุม</string>
-
-    <!-- Message shown in face enrollment dialog once enrollment is completed -->
-    <string name="security_settings_face_enroll_finish_title">เรียบร้อยแล้ว</string>
-
-    <!-- Description shown on face settings page. -->
-    <string name="security_settings_face_description">เพื่อความสะดวกยิ่งขึ้น ให้ตั้งค่าการปลดล็อกด้วยลายนิ้วมือไว้เป็นวิธีสำรองเผื่อคุณสวมหน้ากากหรืออยู่ในที่มืด\n\nระบบจะเก็บใบหน้าของคุณไว้ในอุปกรณ์เท่านั้นและจะไม่ส่งไปยัง Google</string>
-
-    <!-- Title shown for menu item that launches fingerprint settings or enrollment [CHAR LIMIT=50] -->
-    <string name="security_settings_fingerprint_preference_title">Nexus Imprint</string>
-
-    <!-- Title shown for work menu item that launches fingerprint settings or enrollment [CHAR LIMIT=50] -->
-    <string name="security_settings_work_fingerprint_preference_title">Pixel Imprint สำหรับการทำงาน</string>
-
-    <!-- message shown in summary field when no fingerprints are registered -->
-    <string name="security_settings_fingerprint_preference_summary_none">แตะเพื่อตั้งค่าลายนิ้วมือ</string>
-
-    <!-- Introduction title shown in fingerprint enrollment to introduce the fingerprint feature, when fingerprint unlock is disabled by device admin [CHAR LIMIT=40] -->
-    <string name="security_settings_fingerprint_enroll_introduction_title_unlock_disabled">ปลดล็อกด้วย Nexus Imprint</string>
-
-    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard. [CHAR LIMIT=NONE]-->
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_2">Pixel Imprint จะสร้างรูปแบบลายนิ้วมือที่เป็นเอกลักษณ์เพื่อยืนยันว่าเป็นคุณ ในการสร้างรูปแบบลายนิ้วมือนี้ระหว่างการตั้งค่า คุณจะถ่ายภาพลายนิ้วมือจากมุมต่างๆ ที่ไม่ซ้ำกัน</string>
-
-    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard when asking for parental consent. [CHAR LIMIT=NONE]-->
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_2">Pixel Imprint จะสร้างรูปแบบลายนิ้วมือที่เป็นเอกลักษณ์ของบุตรหลานเพื่อยืนยันว่าเป็นตนเอง ในการสร้างรูปแบบลายนิ้วมือนี้ระหว่างการตั้งค่า บุตรหลานจะถ่ายภาพลายนิ้วมือจากมุมต่างๆ ที่ไม่ซ้ำกัน</string>
-
-    <!-- Introduction detail message shown in fingerprint enrollment introduction to learn more about fingerprint [CHAR LIMIT=NONE]-->
-    <string name="security_settings_fingerprint_v2_enroll_introduction_message_learn_more">ดูข้อมูลเพิ่มเติมเกี่ยวกับการปลดล็อก Pixel ด้วยลายนิ้วมือที่ &lt;a href=\'http://g.co/pixel/fingerprintunlock\'&gt;g.co/pixel/fingerprintunlock&lt;/a&gt;</string>
-
-    <!-- Message shown in summary field of biometric settings. [CHAR LIMIT=66] -->
-    <string name="security_settings_biometric_preference_summary_none_enrolled">แตะเพื่อตั้งค่า</string>
-
-    <!-- Message shown in fingerprint enrollment dialog to locate the sensor -->
-    <string name="security_settings_fingerprint_enroll_find_sensor_message">เซ็นเซอร์อยู่ที่ด้านหลังโทรศัพท์ โปรดใช้นิ้วชี้</string>
-
     <!-- Summary for the private space account login error screen. [CHAR LIMIT=NONE] -->
     <string name="private_space_retry_summary">ลงชื่อเข้าใช้บัญชี Google เพื่อใช้กับพื้นที่ส่วนตัว</string>
-
-    <!-- Title for suggested actions for settings up a fingerprint lock [CHAR LIMIT=46] -->
-    <string name="suggested_fingerprint_lock_settings_title">ใช้ Pixel Imprint</string>
-
-    <!-- Title for preference that guides the user through creating a backup unlock pattern for fingerprint [CHAR LIMIT=45]-->
-    <string name="fingerprint_unlock_set_unlock_pattern">Nexus Imprint + รูปแบบ</string>
-
-    <!-- Title for preference that guides the user through creating a backup unlock PIN for fingerprint [CHAR LIMIT=45]-->
-    <string name="fingerprint_unlock_set_unlock_pin">Nexus Imprint + PIN</string>
-
-    <!-- Title for preference that guides the user through creating a backup unlock password for fingerprint [CHAR LIMIT=45]-->
-    <string name="fingerprint_unlock_set_unlock_password">Nexus Imprint + รหัสผ่าน</string>
-
-    <!-- Title for preference that guides the user to skip fingerprint setup [CHAR LIMIT=60]-->
-    <string name="fingerprint_unlock_skip_fingerprint">ดำเนินการต่อโดยไม่ใช้ Nexus Imprint</string>
 
     <!-- Summary text for the subscription preference. [CHAR LIMIT=NONE] -->
     <string name="wifi_subscription_summary">ดูหรือเปลี่ยนการสมัครใช้บริการ OpenRoaming</string>
@@ -114,9 +36,6 @@
     <!-- List of synonyms used in the settings search bar to find the “TalkBack”. [CHAR LIMIT=NONE] -->
     <string name="keywords_talkback">โปรแกรมอ่านหน้าจอ, เสียงแจ้งเตือน, เสียงแจ้งเตือน, เสียงผู้ช่วย, ตาบอด, สายตาเลือนราง, TTS, อ่านออกเสียงข้อความ, อธิบายและอ่านออกเสียง</string>
 
-    <!-- List of synonyms used in the settings search bar to find the “Live Caption”. [CHAR LIMIT=NONE] -->
-    <string name="keywords_live_caption">คำบรรยายวิดีโอ, คำบรรภาพ, คำบรรยาย, Live Transcribe, มีปัญหาในการได้ยิน, สูญเสียการได้ยิน, CART, การแปลงเสียงพูดเป็นข้อความ, คำบรรยาย</string>
-
     <!-- List of synonyms used in the settings search bar to find the “Live Transcribe”. [CHAR LIMIT=NONE] -->
     <string name="keywords_live_transcribe">คำบรรยายแทนเสียง, คำอธิบายภาพ, คำบรรยาย, คำบรรยายสด, มีปัญหาในการได้ยิน, สูญเสียการได้ยิน, CART, การแปลงเสียงพูดเป็นข้อความ</string>
 
@@ -137,21 +56,6 @@
 
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">เสียง, การควบคุมด้วยเสียง, การเคลื่อนไหว, มือ, ไมค์, ไมโครโฟน, การพิมพ์ตามคำบอก, พูดคุย, ควบคุม</string>
-
-    <!-- Activity title for App Fuel Gauge summary -->
-    <string name="power_usage_summary_title">แบตเตอรี่และการชาร์จ</string>
-
-    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
-    <string name="battery_advance_info">สรุป</string>
-    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
-    <string name="battery_advance_info_for_slot">ข้อมูลสรุปสำหรับ %s</string>
-    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
-    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">เนื้อหาที่ AI สร้างขึ้น</a></string>
-    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
-    <string name="battery_advance_info_menu">ข้อมูลสรุปการใช้งานแบตเตอรี่</string>
-
-    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">ระบบจะไม่วัดการใช้งานแบตเตอรี่และเวลาอยู่หน้าจอขณะที่กำลังชาร์จโทรศัพท์\nระยะเวลาการใช้งานแบตเตอรี่ปกติจะคำนวณโดยอิงตามกิจกรรมในช่วง 14 วันที่ผ่านมา\nแอปของระบบเป็นซอฟต์แวร์สำคัญสำหรับ Pixel และปิดไม่ได้ เพื่อให้เข้าใจง่าย สรุปจึงรวมเฉพาะแอปที่คุณใช้งานอยู่</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">เปิดแบตเตอรี่แบบปรับอัตโนมัติ</string>
@@ -174,9 +78,6 @@
     <!-- Help text if battery is not present. [CHAR LIMIT=NONE] -->
     <string name="battery_missing_link_message">ดูข้อมูลเพิ่มเติม</string>
 
-    <!-- Summary text of the "back up data" setting -->
-    <string name="backup_data_summary">สำรองข้อมูลแอป รหัสผ่าน Wi-Fi และการตั้งค่าอื่นๆ ลงในเซิร์ฟเวอร์ของ Google</string>
-
     <!-- Dialog title for confirmation to erase full backup data from server -->
     <string name="fullbackup_erase_dialog_message">หยุดการสำรองข้อมูลอุปกรณ์ (เช่น รหัสผ่าน Wi-Fi และประวัติการโทร) และข้อมูลแอป (เช่น การตั้งค่าและไฟล์ที่แอปจัดเก็บไว้) พร้อมทั้งลบสำเนาทั้งหมดบน Google ไดรฟ์ไหม</string>
 
@@ -190,9 +91,6 @@
 
     <!-- Summary for sound settings, explaining a few important settings under it [CHAR LIMIT=NONE]-->
     <string name="sound_dashboard_summary">ระดับเสียงและการโต้ตอบการสัมผัส</string>
-
-    <!-- Permissions usage summary, which describes what the permissions usage does [CHAR LIMIT=NONE] -->
-    <string name="permissions_usage_summary">กิจกรรมบนแอปและกิจกรรมของผู้ช่วย AI</string>
 
     <!-- Title of one of the choices in a dialog (with title defined in usb_use) that lets the user
          select what the USB connection for this device should be used for. This choice

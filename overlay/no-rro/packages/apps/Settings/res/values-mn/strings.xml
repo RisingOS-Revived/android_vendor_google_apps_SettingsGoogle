@@ -6,89 +6,8 @@
     <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
     <string name="owner_info_settings_edit_text_hint">Жишээ нь Joe-н Pixel.</string>
 
-    <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
-    <string name="security_settings_face_preference_summary_none">Царай тохируулахын тулд товшино уу</string>
-
-    <!-- Introduction detail message shown in face education [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_education_message">Дараагийн дэлгэц дээр царайныхаа бүхий л өнцгийн зургийг авахын тулд толгойгоо эргүүлнэ үү</string>
-
-    <!-- Button shown which shows accessibility toggles for face enrollment when clicked. [CHAR LIMIT=32] -->
-    <string name="security_settings_face_enroll_introduction_accessibility">Харааны бэрхшээлтэй эсвэл толгойгоо хөдөлгөх боломжгүй хэрэглэгчийн тохируулга</string>
-
-    <!-- Message shown for a toggle which when enabled, allows the user to enroll using a simpler flow for accessibility [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_introduction_accessibility_vision">Нүд нээлттэй байх шаардлагатай</string>
-
-    <!-- Title of a section on the face enrollment introduction page that provides additional information. [CHAR LIMIT=40] -->
-    <string name="security_settings_face_enroll_introduction_info_title">Санамж</string>
-
-    <!-- Message on the face enrollment introduction page that provides information about glasses. [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_introduction_info_glasses">Нүдний шил эсвэл үл ялиг өнгө оруулсан нарны шил зүүж болно.</string>
-
-    <!-- Message on the face enrollment introduction page that provides information about glasses when asking for parental consent. [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_introduction_info_consent_glasses">Хэрэв таны хүүхэд ердийн үед нүдний шил зүүдэг бол тохируулгын үеэр шилээ зүүж болно.</string>
-
-    <!-- Title of a section on the face enrollment introduction page that explains how face unlock works. [CHAR LIMIT=40] -->
-    <string name="security_settings_face_enroll_introduction_how_title">Энэ нь хэрхэн ажилладаг вэ?</string>
-
-    <!-- Title of a section on the face enrollment introduction page that explains privacy controls for face unlock. [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_introduction_control_title">Хяналт таны гарт</string>
-
-    <!-- Title of a section on the face enrollment introduction page that explains privacy controls for face unlock when asking for parental consent. [CHAR LIMIT=NONE] -->
-    <string name="security_settings_face_enroll_introduction_control_consent_title">Хяналт танд болон таны хүүхдэд байна</string>
-
-    <!-- Dialog message for dialog which shows when face cannot be enrolled. [CHAR LIMIT=45] -->
-    <string name="security_settings_face_enroll_error_dialog_title">Бүртгэлийг гүйцээж чадсангүй</string>
-
-    <!-- Message shown in face enrollment dialog once enrollment is completed -->
-    <string name="security_settings_face_enroll_finish_title">Ямар ч асуудалгүй байна!</string>
-
-    <!-- Button text to exit face wizard after everything is done [CHAR LIMIT=15] -->
-    <string name="security_settings_face_enroll_done">Дууссан</string>
-
-    <!-- Description shown on face settings page. -->
-    <string name="security_settings_face_description">Илүү дөхөм хэрэглээний үүднээс маск зүүж эсвэл харанхуй хэсэгт байх үедээ зориулж Хурууны хээгээр түгжээ тайлахыг нөөцөөр тохируулна уу.\n\nТаны царайг зөвхөн төхөөрөмж дээр хадгалдаг бөгөөд Google рүү хэзээ ч илээдэггүй.</string>
-
-    <!-- Title shown for menu item that launches fingerprint settings or enrollment [CHAR LIMIT=50] -->
-    <string name="security_settings_fingerprint_preference_title">Nexus Imprint</string>
-
-    <!-- Title shown for work menu item that launches fingerprint settings or enrollment [CHAR LIMIT=50] -->
-    <string name="security_settings_work_fingerprint_preference_title">Ажлын зориулалттай Pixel Imprint</string>
-
-    <!-- message shown in summary field when no fingerprints are registered -->
-    <string name="security_settings_fingerprint_preference_summary_none">Хурууны хээ тохируулахын тулд товшино уу</string>
-
-    <!-- Introduction title shown in fingerprint enrollment to introduce the fingerprint feature, when fingerprint unlock is disabled by device admin [CHAR LIMIT=40] -->
-    <string name="security_settings_fingerprint_enroll_introduction_title_unlock_disabled">Nexus дардсаар түгжээ тайлах</string>
-
-    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard. [CHAR LIMIT=NONE]-->
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_2">Pixel Imprint нь таныг мөн болохыг баталгаажуулахын тулд таны хурууны хээний өвөрмөц загварыг үүсгэнэ. Тохируулгын үеэр энэ хурууны хээний загварыг үүсгэхийн тулд та хурууныхаа хээний зургийг өөр өөр байрлалаас авна.</string>
-
-    <!-- Introduction description message shown in fingerprint enrollment introduction screen in setup wizard when asking for parental consent. [CHAR LIMIT=NONE]-->
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_2">Pixel Imprint нь таны хүүхдийг мөн болохыг баталгаажуулахын тулд түүний хурууны хээний өвөрмөц загварыг үүсгэнэ. Тохируулгын үеэр энэ хурууны хээний загварыг үүсгэхийн тулд таны хүүхэд хурууныхаа хээний зургийг өөр өөр байрлалаас авна.</string>
-
-    <!-- Introduction detail message shown in fingerprint enrollment introduction to learn more about fingerprint [CHAR LIMIT=NONE]-->
-    <string name="security_settings_fingerprint_v2_enroll_introduction_message_learn_more">&lt;a href=\'http://g.co/pixel/fingerprintunlock\'&gt;g.co/pixel/fingerprintunlock&lt;/a&gt; дээрээс Pixel-н Хурууны хээгээр түгжээ тайлах талаар нэмэлт мэдээлэл авна уу.</string>
-
-    <!-- Message shown in summary field of biometric settings. [CHAR LIMIT=66] -->
-    <string name="security_settings_biometric_preference_summary_none_enrolled">Тохируулахын тулд товшино уу</string>
-
     <!-- Summary for the private space account login error screen. [CHAR LIMIT=NONE] -->
     <string name="private_space_retry_summary">Хувийн орон зайтайгаа ашиглах Google Бүртгэлд нэвтэрнэ үү</string>
-
-    <!-- Title for suggested actions for settings up a fingerprint lock [CHAR LIMIT=46] -->
-    <string name="suggested_fingerprint_lock_settings_title">Pixel Imprint-г ашиглах</string>
-
-    <!-- Title for preference that guides the user through creating a backup unlock pattern for fingerprint [CHAR LIMIT=45]-->
-    <string name="fingerprint_unlock_set_unlock_pattern">Nexus дардас + Загвар</string>
-
-    <!-- Title for preference that guides the user through creating a backup unlock PIN for fingerprint [CHAR LIMIT=45]-->
-    <string name="fingerprint_unlock_set_unlock_pin">Nexus дардас + ПИН</string>
-
-    <!-- Title for preference that guides the user through creating a backup unlock password for fingerprint [CHAR LIMIT=45]-->
-    <string name="fingerprint_unlock_set_unlock_password">Nexus дардас + Нууц үг</string>
-
-    <!-- Title for preference that guides the user to skip fingerprint setup [CHAR LIMIT=60]-->
-    <string name="fingerprint_unlock_skip_fingerprint">Nexus дардасгүйгээр үргэлжлүүлэх</string>
 
     <!-- Summary text for the subscription preference. [CHAR LIMIT=NONE] -->
     <string name="wifi_subscription_summary">OpenRoaming захиалгыг харах эсвэл өөрчлөх</string>
@@ -138,21 +57,6 @@
     <!-- List of synonyms used in the settings search bar to find the “Voice Access”. [CHAR LIMIT=NONE] -->
     <string name="keywords_voice_access">дуу хоолой, дуут хяналт, мотор, гар, мик, микрофон, дуу хоолойгоор бичих, ярих, хянах</string>
 
-    <!-- Activity title for App Fuel Gauge summary -->
-    <string name="power_usage_summary_title">Батарей, цэнэглэх</string>
-
-    <!-- Title for the battery advance info tip [CHAR LIMIT=NONE] -->
-    <string name="battery_advance_info">Хураангуй</string>
-    <!-- Title for the battery advance info tip with a selected slot. [CHAR LIMIT=NONE] -->
-    <string name="battery_advance_info_for_slot">%s-н хураангуй</string>
-    <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
-    <string name="battery_advance_info_learn_more"><a href="https://policies.google.com/terms/generative-ai">ХОУ-аар үүсгэсэн контент</a></string>
-    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
-    <string name="battery_advance_info_menu">Батарей ашиглалтын хураангуй</string>
-
-    <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">Утсыг цэнэглэж байхад батарей ашиглалт, дэлгэцийн цагийг хэмждэггүй.\nБатарейн ердийн ажиллах хугацааг таны сүүлийн 14 хоногийн хэрэглээнд тулгуурлан тооцоолдог.\nСистемийн аппууд таны Pixel-д зайлшгүй шаардлагатай программ хангамж бөгөөд тэдгээрийг унтраах боломжгүй. Хялбаршуулахын тулд хураангуйд зөвхөн таны идэвхтэй ашигладаг аппуудыг оруулдаг.</string>
-
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Дасан зохицох батарейг асаах</string>
 
@@ -174,9 +78,6 @@
     <!-- Help text if battery is not present. [CHAR LIMIT=NONE] -->
     <string name="battery_missing_link_message">Нэмэлт мэдээлэл авах</string>
 
-    <!-- Summary text of the "back up data" setting -->
-    <string name="backup_data_summary">Апп-н өгөгдөл, Wi-Fi нууц үг болон бусад тохиргоог Google серверт нөөцөлнө үү</string>
-
     <!-- Dialog title for confirmation to erase full backup data from server -->
     <string name="fullbackup_erase_dialog_message">Төхөөрөмжийн өгөгдөл (Wi-Fi-ийн нууц үг, дуудлагын түүх зэрэг) болон апп-н өгөгдлийг (тохиргоо болон апп-н хадгалсан файл зэрэг) нөөцлөхөө зогсоож, Google Драйвт байгаа хуулбарыг устгах уу?</string>
 
@@ -190,9 +91,6 @@
 
     <!-- Summary for sound settings, explaining a few important settings under it [CHAR LIMIT=NONE]-->
     <string name="sound_dashboard_summary">Дууны түвшин, хүртэхүй</string>
-
-    <!-- Permissions usage summary, which describes what the permissions usage does [CHAR LIMIT=NONE] -->
-    <string name="permissions_usage_summary">Апп, ХОУ-ы туслахын үйл ажиллагаа</string>
 
     <!-- Title of one of the choices in a dialog (with title defined in usb_use) that lets the user
          select what the USB connection for this device should be used for. This choice

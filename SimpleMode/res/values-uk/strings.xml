@@ -6,7 +6,6 @@
     <string name="simple_mode_description">Збільште розмір тексту й значків, спростіть макет і додайте кнопки навігації. LINK_BEGINДокладніше про простий режим.LINK_END</string>
     <string name="simple_mode_off_summary">Вимкнено / Спростити дизайн екрана й полегшити читання тексту</string>
     <string name="simple_mode_on_summary">Увімкнено / Спростити дизайн екрана й полегшити читання тексту</string>
-    <string name="simple_mode_summary">Зробити текст більш розбірливим, спростити дизайн екрана й навігацію</string>
     <string name="simple_mode_suw_description">Щоб працювати з пристроєм було легше, а інтерфейс був зручнішим, Pixel може автоматично завантажити важливі додатки й віджети, оптимізувати вигляд екрана, налаштувати шрифт і багато іншого</string>
     <string name="simple_mode_suw_done_button">Готово</string>
     <string name="simple_mode_switch_title">Використовувати простий режим</string>

@@ -9,11 +9,6 @@
     android:key="system_dashboard_screen"
     android:title="@string/header_category_system">
 
-    <PreferenceCategory
-        android:key="retail_demo_category"
-        android:title="@string/retail_demo_title"
-        android:order="-410"
-        settings:controller="com.android.settings.widget.SystemCategoryController"/>
 
     <PreferenceCategory
         android:key="software_update_category"
@@ -130,14 +125,6 @@
             android:fragment="com.android.settings.gestures.GestureSettings"
             settings:controller="com.android.settings.gestures.GesturesSettingPreferenceController"/>
 
-        <Preference
-            android:key="light_animations_settings"
-            android:title="@string/light_animations_title"
-            android:summary="@string/light_animations_summary"
-            android:icon="@drawable/ic_light_animations"
-            android:fragment="com.google.android.settings.system.lights.LightAnimationsSettingsProfileSelectFragment"
-            settings:keywords="@string/keywords_light_animations_settings"
-            settings:controller="com.google.android.settings.system.lights.LightAnimationsPreferenceController"/>
 
         <SwitchPreferenceCompat
             android:key="search_gesture_press_hold"
@@ -223,7 +210,7 @@
             android:key="reset_dashboard"
             android:title="@string/reset_dashboard_title"
             android:icon="@drawable/ic_restore"
-            android:fragment="com.google.android.settings.system.GoogleResetDashboardFragment"
+            android:fragment="com.android.settings.system.ResetDashboardFragment"
             settings:controller="com.android.settings.system.ResetPreferenceController"/>
     </PreferenceCategory>
 </PreferenceScreen>

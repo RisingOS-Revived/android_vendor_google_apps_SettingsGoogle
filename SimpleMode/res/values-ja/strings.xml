@@ -6,7 +6,6 @@
     <string name="simple_mode_description">テキストとアイコンを大きくし、レイアウトをシンプルにして、ナビゲーション ボタンを追加します。LINK_BEGINシンプル設定の詳細LINK_ENDをご確認ください。</string>
     <string name="simple_mode_off_summary">OFF / 画面のレイアウトをシンプルにし、テキストを読みやすくします</string>
     <string name="simple_mode_on_summary">ON / 画面のレイアウトをシンプルにし、テキストを読みやすくします</string>
-    <string name="simple_mode_summary">テキストの読みやすさを改善し、画面のレイアウトやナビゲーションをシンプルにします</string>
     <string name="simple_mode_suw_description">画面をすっきりさせて、簡単に使い始められるように、必要なアプリやウィジェットのダウンロード、画面レイアウトの調整、フォントの設定などを自動的に行います。</string>
     <string name="simple_mode_suw_done_button">完了</string>
     <string name="simple_mode_switch_title">シンプル設定を使用する</string>
