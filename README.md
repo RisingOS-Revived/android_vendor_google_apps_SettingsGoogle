@@ -23,14 +23,11 @@ SettingsGoogle/
 ├── AndroidManifest.xml        app manifest
 ├── AndroidManifest-res.xml    SettingsGoogle-core manifest
 ├── src/                       Google code
-├── res/, res-product/         Google-added resources only
+├── res/, res-product/         Google resources and overrides of AOSP Settings ones
 │
 ├── GeneralAccess/             application class, feature factory
 ├── LocalePicker/              setup wizard language and region picker
-├── SimpleMode/                Simple View
-│
-└── overlay/
-    └── no-rro/                overrides of AOSP Settings resources
+└── SimpleMode/                Simple View
 ```
 
 ## Product integration
@@ -40,13 +37,9 @@ do the wiring in its product makefiles:
 
 ```make
 PRODUCT_PACKAGES += SettingsGoogle
-
-PRODUCT_PACKAGE_OVERLAYS += vendor/unbundled_google/packages/SettingsGoogle/overlay/no-rro
-PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += vendor/unbundled_google/packages/SettingsGoogle/overlay/no-rro
 ```
 
-- `overlay/no-rro` must stay a static overlay. It mirrors the AOSP paths of
-  Settings' `res` and `res-product`.
+- `res` and `res-product` win over the AOSP Settings resources of the same name.
 - The platform also provides the privapp permissions file.
 - Some features still come from the stock product/vendor RROs and Pixel
   sysconfig features.
