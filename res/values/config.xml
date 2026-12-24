@@ -4,7 +4,7 @@
 -->
 <resources>
     <!-- User avatar dialog result broadcast explicit package -->
-    <string name="config_avatar_picker_package" translatable="false">com.google.android.avatarpicker</string>
+    <string name="config_avatar_picker_package" translatable="false">com.android.avatarpicker</string>
 
     <!-- Package name and fully-qualified class name for the wallpaper picker activity. -->
     <string name="config_wallpaper_picker_package" translatable="false">com.google.android.apps.wallpaper</string>
