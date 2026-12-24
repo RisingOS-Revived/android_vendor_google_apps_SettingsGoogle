@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">裝置會回復先前的設定</string>
     <string name="simple_view_feature_enabled_dialog_message">目前的字型比「精簡版面」設定大。使用「精簡版面」會縮小字型。</string>
     <string name="simple_view_feature_enabled_dialog_title">字型會縮小</string>
+    <string name="simple_mode_summary">讓文字更容易閱讀，並簡化螢幕版面配置和瀏覽方式</string>
 </resources>

@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Je apparaat keert terug naar de vorige instellingen</string>
     <string name="simple_view_feature_enabled_dialog_message">Je huidige lettertype is groter dan de instellingen voor Eenvoudige weergave. Als je Eenvoudige weergave gebruikt, wordt de lettergrootte kleiner.</string>
     <string name="simple_view_feature_enabled_dialog_title">Lettergrootte wordt verkleind</string>
+    <string name="simple_mode_summary">Verbeter de leesbaarheid van tekst en vereenvoudig de schermindeling en navigatie</string>
 </resources>

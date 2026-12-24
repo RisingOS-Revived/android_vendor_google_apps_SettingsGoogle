@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Таны төхөөрөмж өмнөх тохиргоо руугаа буцна</string>
     <string name="simple_view_feature_enabled_dialog_message">Таны одоогийн фонт Энгийн харагдах байдлын тохиргооноос том байна. Энгийн харагдах байдлыг ашиглавал таны фонтын хэмжээг багасгана.</string>
     <string name="simple_view_feature_enabled_dialog_title">Фонтын хэмжээг багасгана</string>
+    <string name="simple_mode_summary">Текстийн гаргацыг сайжруулж, дэлгэцийн бүдүүвч, навигацыг хялбарчилна уу</string>
 </resources>

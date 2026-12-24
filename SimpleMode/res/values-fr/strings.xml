@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Votre appareil reviendra aux paramètres précédents</string>
     <string name="simple_view_feature_enabled_dialog_message">Votre police actuelle est plus grande que celle définie dans les paramètres Simple View. L\'utilisation de Simple View réduira votre taille de police.</string>
     <string name="simple_view_feature_enabled_dialog_title">Réduction de la taille de police</string>
+    <string name="simple_mode_summary">Améliorer la lisibilité du texte et simplifier la navigation ainsi que la disposition de l\'écran</string>
 </resources>

@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Устройство будет использовать прежние настройки</string>
     <string name="simple_view_feature_enabled_dialog_message">Текущий шрифт крупнее того, что задан в настройках простого режима. Если включить этот режим, размер шрифта уменьшится.</string>
     <string name="simple_view_feature_enabled_dialog_title">Размер шрифта уменьшится</string>
+    <string name="simple_mode_summary">Сделать текст более различимым, упростить дизайн и навигацию</string>
 </resources>

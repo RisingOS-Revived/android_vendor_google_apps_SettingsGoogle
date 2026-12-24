@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">ਤੁਹਾਡਾ ਡੀਵਾਈਸ ਪਿਛਲੀਆਂ ਸੈਟਿੰਗਾਂ \'ਤੇ ਵਾਪਸ ਚਲਾ ਜਾਵੇਗਾ</string>
     <string name="simple_view_feature_enabled_dialog_message">ਤੁਹਾਡਾ ਮੌਜੂਦਾ ਫ਼ੌਂਟ ਸਿੰਪਲ ਵਿਊ ਸੰਬੰਧੀ ਸੈਟਿੰਗਾਂ ਤੋਂ ਵੱਡਾ ਹੈ। ਸਿੰਪਲ ਵਿਊ ਦੀ ਵਰਤੋਂ ਕਰਨ ਨਾਲ ਤੁਹਾਡਾ ਫੌਂਟ ਆਕਾਰ ਛੋਟਾ ਹੋ ਜਾਵੇਗਾ।</string>
     <string name="simple_view_feature_enabled_dialog_title">ਫੌਂਟ ਆਕਾਰ ਛੋਟਾ ਹੋ ਜਾਵੇਗਾ</string>
+    <string name="simple_mode_summary">ਲਿਖਤ ਸਪਸ਼ਟਤਾ ਨੂੰ ਬਿਹਤਰ ਬਣਾਓ ਅਤੇ ਸਕ੍ਰੀਨ ਖਾਕੇ ਅਤੇ ਨੈਵੀਗੇਸ਼ਨ ਨੂੰ ਸਰਲ ਬਣਾਓ</string>
 </resources>

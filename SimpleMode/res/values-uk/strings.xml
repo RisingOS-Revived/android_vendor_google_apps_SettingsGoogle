@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">На пристрої відновляться попередні налаштування</string>
     <string name="simple_view_feature_enabled_dialog_message">Поточний шрифт більший, ніж у налаштуваннях простого режиму. Якщо ввімкнути простий режим, розмір шрифту зменшиться.</string>
     <string name="simple_view_feature_enabled_dialog_title">Розмір шрифту зменшиться</string>
+    <string name="simple_mode_summary">Зробити текст більш розбірливим, спростити дизайн екрана й навігацію</string>
 </resources>

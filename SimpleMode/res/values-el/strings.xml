@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Η συσκευή σας θα επιστρέψει στις προηγούμενες ρυθμίσεις</string>
     <string name="simple_view_feature_enabled_dialog_message">Η τρέχουσα γραμματοσειρά σας είναι μεγαλύτερη από τις ρυθμίσεις της Απλής προβολής. Η χρήση της Απλής προβολής θα μειώσει το μέγεθος της γραμματοσειράς σας.</string>
     <string name="simple_view_feature_enabled_dialog_title">Το μέγεθος της γραμματοσειράς θα μειωθεί</string>
+    <string name="simple_mode_summary">Βελτιώστε την αναγνωσιμότητα του κειμένου και απλοποιήστε τη διάταξη της οθόνης και την πλοήγηση</string>
 </resources>

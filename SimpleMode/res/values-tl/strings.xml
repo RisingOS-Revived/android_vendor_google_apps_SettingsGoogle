@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Babalik ang iyong device sa mga dating setting</string>
     <string name="simple_view_feature_enabled_dialog_message">Mas malaki ang kasalukuyan mong font kaysa sa mga setting ng Simple View. Kapag ginamit ang Simple View, liliit ang font mo.</string>
     <string name="simple_view_feature_enabled_dialog_title">Liliit ang font</string>
+    <string name="simple_mode_summary">Padaliing mabasa ang text, at pasimplehin ang layout ng screen at navigation</string>
 </resources>

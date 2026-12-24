@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">আপনার ডিভাইস আগের সেটিংসে ফিরে যাবে</string>
     <string name="simple_view_feature_enabled_dialog_message">আপনার বর্তমান ফন্টের সাইজ \'সিম্পেল ভিউ\' সেটিংসের থেকে বড়। \'সিম্পেল ভিউ\' ব্যবহার করলে আপনার ফন্টের সাইজ ছোট হয়ে যাবে।</string>
     <string name="simple_view_feature_enabled_dialog_title">ফন্টের সাইজ ছোট হয়ে যাবে</string>
+    <string name="simple_mode_summary">টেক্সট আরও সুস্পষ্ট করুন এবং স্ক্রিনের লেআউট ও নেভিগেশন সহজ করুন</string>
 </resources>

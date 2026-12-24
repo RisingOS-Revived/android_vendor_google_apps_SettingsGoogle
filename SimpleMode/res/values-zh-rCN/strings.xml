@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">设备将恢复原先的设置</string>
     <string name="simple_view_feature_enabled_dialog_message">当前的字体大于“精简视图”设置所应用的字体。使用“精简视图”将减小字号。</string>
     <string name="simple_view_feature_enabled_dialog_title">字号将会减小</string>
+    <string name="simple_mode_summary">提高文字易读性，简化屏幕布局和导航体验</string>
 </resources>

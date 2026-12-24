@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Il dispositivo tornerà alle impostazioni precedenti</string>
     <string name="simple_view_feature_enabled_dialog_message">Le dimensioni attuali del carattere superano quelle previste dalle impostazioni di Visualizzazione Semplice. Con Visualizzazione Semplice verranno ridotte.</string>
     <string name="simple_view_feature_enabled_dialog_title">Le dimensioni del carattere verranno ridotte</string>
+    <string name="simple_mode_summary">Migliora la leggibilità dei testi e semplifica la navigazione e il layout dello schermo</string>
 </resources>

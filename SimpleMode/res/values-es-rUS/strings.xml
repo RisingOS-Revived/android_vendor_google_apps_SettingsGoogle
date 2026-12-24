@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Tu dispositivo volverá a la configuración anterior</string>
     <string name="simple_view_feature_enabled_dialog_message">Tu fuente actual es más grande que la de la configuración de la Vista simple. Si usas la Vista simple, se reducirá el tamaño.</string>
     <string name="simple_view_feature_enabled_dialog_title">Se reducirá el tamaño de la fuente</string>
+    <string name="simple_mode_summary">Mejora la legibilidad del texto y simplifica el diseño de la pantalla y la navegación</string>
 </resources>

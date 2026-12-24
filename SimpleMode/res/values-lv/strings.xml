@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Ierīcē tiks atjaunoti iepriekšējie iestatījumi</string>
     <string name="simple_view_feature_enabled_dialog_message">Jūsu pašreizējais fonta lielums ir lielāks par vienkāršā skata iestatījumos noteikto. Izmantojot vienkāršo skatu, fonta lielums samazināsies.</string>
     <string name="simple_view_feature_enabled_dialog_title">Fonta lielums samazināsies</string>
+    <string name="simple_mode_summary">Uzlabojiet teksta salasāmību un vienkāršojiet ekrāna izkārtojumu un navigāciju ekrānā.</string>
 </resources>

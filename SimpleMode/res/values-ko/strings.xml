@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">기기가 이전 설정으로 돌아갑니다</string>
     <string name="simple_view_feature_enabled_dialog_message">현재 글꼴은 간단히 보기 설정보다 큽니다. 간단히 보기를 사용하면 글꼴 크기가 작아집니다.</string>
     <string name="simple_view_feature_enabled_dialog_title">글꼴 크기가 작아집니다</string>
+    <string name="simple_mode_summary">텍스트 가독성을 개선하고 화면 레이아웃과 탐색 간소화</string>
 </resources>

@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Enheten återgår till de tidigare inställningarna</string>
     <string name="simple_view_feature_enabled_dialog_message">Den nuvarande fonten är större än inställningen för enkel vy. Om du använder enkel vy blir fonten mindre.</string>
     <string name="simple_view_feature_enabled_dialog_title">Fonten blir mindre</string>
+    <string name="simple_mode_summary">Förbättra läsbarheten för text och förenkla skärmlayouten och navigeringen</string>
 </resources>

@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Laite palaa käyttämään aiempia asetuksia</string>
     <string name="simple_view_feature_enabled_dialog_message">Nykyinen fontti on suurempi kuin yksinkertaisen näkymän asetus. Yksinkertaisen näkymän käyttäminen pienentää fonttikokoa.</string>
     <string name="simple_view_feature_enabled_dialog_title">Fonttikokoa pienennetään</string>
+    <string name="simple_mode_summary">Paranna tekstin luettavuutta ja yksinkertaista näytöllä siirtymistä ja sen asettelua</string>
 </resources>

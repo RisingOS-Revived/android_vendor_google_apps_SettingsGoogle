@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Vo vašom zariadení sa obnovia predchádzajúce nastavenia</string>
     <string name="simple_view_feature_enabled_dialog_message">Vaše aktuálne písmo je väčšie ako písmo v nastaveniach jednoduchého režimu. Pomocou jednoduchého režimu môžete zmenšiť veľkosť písma.</string>
     <string name="simple_view_feature_enabled_dialog_title">Písmo bude zmenšené</string>
+    <string name="simple_mode_summary">Zlepšiť čitateľnosť textu a zjednodušiť rozloženie obrazovky aj ovládanie</string>
 </resources>

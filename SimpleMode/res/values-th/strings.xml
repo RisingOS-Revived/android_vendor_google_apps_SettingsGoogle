@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">อุปกรณ์จะเปลี่ยนกลับไปใช้การตั้งค่าก่อนหน้า</string>
     <string name="simple_view_feature_enabled_dialog_message">แบบอักษรปัจจุบันใหญ่กว่าการตั้งค่าของมุมมองเรียบง่าย การใช้มุมมองเรียบง่ายจะลดขนาดแบบอักษร</string>
     <string name="simple_view_feature_enabled_dialog_title">ขนาดแบบอักษรจะลดลง</string>
+    <string name="simple_mode_summary">ปรับปรุงข้อความให้อ่านง่ายขึ้น รวมถึงลดความซับซ้อนของเลย์เอาต์หน้าจอและการไปยังส่วนต่างๆ</string>
 </resources>

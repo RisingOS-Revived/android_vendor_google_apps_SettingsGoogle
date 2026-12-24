@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Устройството ви ще се върне към предишните настройки</string>
     <string name="simple_view_feature_enabled_dialog_message">Текущият размер на шрифта е по-голям от този в настройките за опростения изглед. Ако използвате опростения изглед, размерът на шрифта ще бъде намален.</string>
     <string name="simple_view_feature_enabled_dialog_title">Размерът на шрифта ще бъде намален</string>
+    <string name="simple_mode_summary">Подобрете четливостта на текста и опростете навигацията и оформлението на екрана</string>
 </resources>

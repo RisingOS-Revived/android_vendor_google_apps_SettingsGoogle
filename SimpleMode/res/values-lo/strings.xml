@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">ອຸປະກອນຂອງທ່ານຈະກັບໄປໃຊ້ການຕັ້ງຄ່າກ່ອນໜ້າ</string>
     <string name="simple_view_feature_enabled_dialog_message">ຟອນປັດຈຸບັນຂອງທ່ານໃຫຍ່ກວ່າການຕັ້ງຄ່າຂອງມຸມມອງແບບງ່າຍ. ການໃຊ້ມຸມມອງແບບງ່າຍຈະຫຼຸດຂະໜາດຟອນຂອງທ່ານ.</string>
     <string name="simple_view_feature_enabled_dialog_title">ຂະໜາດຟອນຈະຫຼຸດລົງ</string>
+    <string name="simple_mode_summary">ປັບປຸງຂໍ້ຄວາມໃຫ້ອ່ານງ່າຍຂຶ້ນ, ພ້ອມທັງຫຼຸດຄວາມຊັບຊ້ອນຂອງໂຄງຮ່າງໜ້າຈໍ ແລະ ການນຳທາງ</string>
 </resources>

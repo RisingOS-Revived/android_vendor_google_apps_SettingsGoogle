@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">سيتم ضبط جهازك على الإعدادات السابقة</string>
     <string name="simple_view_feature_enabled_dialog_message">حجم الخط الذي تستخدمه حاليًا أكبر من الحجم المستخدَم في إعدادات ميزة \"العرض المبسّط\". وسيؤدي استخدام الميزة إلى تقليل حجم الخط.</string>
     <string name="simple_view_feature_enabled_dialog_title">سيتم تقليل حجم الخط</string>
+    <string name="simple_mode_summary">تحسين وضوح النص وتبسيط تنسيق الشاشة وطريقة التنقّل</string>
 </resources>

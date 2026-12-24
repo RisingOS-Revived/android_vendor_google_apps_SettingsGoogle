@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">तुमचे डिव्हाइस मागील सेटिंग्जवर परत येईल</string>
     <string name="simple_view_feature_enabled_dialog_message">तुमचा सद्य फाँट हा सिंपल व्ह्यू च्या सेटिंग्जहून मोठा आहे. सिंपल व्ह्यू वापरल्याने तुमच्या फाँटचा आकार कमी होईल.</string>
     <string name="simple_view_feature_enabled_dialog_title">फाँटचा आकार कमी होईल</string>
+    <string name="simple_mode_summary">मजकुराच्या सुवाच्यतेमध्ये सुधारणा करा आणि स्क्रीन लेआउट व नेव्हिगेशन सोपे करा</string>
 </resources>

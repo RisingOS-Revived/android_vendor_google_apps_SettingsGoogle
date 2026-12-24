@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Jou toestel sal na vorige instellings terugkeer</string>
     <string name="simple_view_feature_enabled_dialog_message">Jou huidige lettertipe is groter as die Skoonaansig-instellings. As jy Skoonaansig gebruik, sal dit jou lettergrootte verminder.</string>
     <string name="simple_view_feature_enabled_dialog_title">Lettergrootte sal verminder</string>
+    <string name="simple_mode_summary">Verbeter teksleesbaarheid en vereenvoudig skermuitleg en navigasie</string>
 </resources>

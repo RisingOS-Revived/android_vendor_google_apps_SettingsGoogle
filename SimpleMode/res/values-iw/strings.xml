@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">המכשיר יחזור להגדרות הקודמות</string>
     <string name="simple_view_feature_enabled_dialog_message">הגופן הנוכחי גדול יותר מההגדרות של התצוגה הפשוטה. מעבר לתצוגה הפשוטה יקטין את גודל הגופן.</string>
     <string name="simple_view_feature_enabled_dialog_title">הגופן יהיה קטן יותר</string>
+    <string name="simple_mode_summary">שיפור הקריאוּת של הטקסט, תצוגת מסך פשוטה יותר וניווט נוח</string>
 </resources>

@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Уређај ће се вратити на претходна подешавања</string>
     <string name="simple_view_feature_enabled_dialog_message">Тренутни фонт је већи него у подешавањима једноставног приказа. Коришћење једноставног приказа ће смањити величину фонта.</string>
     <string name="simple_view_feature_enabled_dialog_title">Величина фонта ће се смањити</string>
+    <string name="simple_mode_summary">Побољшајте читљивост текста, поједноставите изглед екрана и кретање по њему</string>
 </resources>

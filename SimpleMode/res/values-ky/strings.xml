@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Түзмөгүңүз мурунку параметрлерге кайтат</string>
     <string name="simple_view_feature_enabled_dialog_message">Учурдагы арибиңиз Жөнөкөй көрүнүштүн параметрлериндеги ариптен чоңураак. Жөнөкөй көрүнүштү колдонсоңуз, арибиңиздин өлчөмү азаят.</string>
     <string name="simple_view_feature_enabled_dialog_title">Ариптин өлчөмү азаят</string>
+    <string name="simple_mode_summary">Текстти тагыраак көрсөтүп, жасалганы жана өтүү аракетин жөнөкөйлөтөсүз</string>
 </resources>

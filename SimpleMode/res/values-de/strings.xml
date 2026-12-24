@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Dein Gerät wird auf die vorherigen Einstellungen zurückgesetzt</string>
     <string name="simple_view_feature_enabled_dialog_message">Deine aktuelle Schriftgröße ist größer als die der einfachen Ansicht. Wenn du die einfache Ansicht nutzt, wird die Schriftgröße verkleinert.</string>
     <string name="simple_view_feature_enabled_dialog_title">Schriftgröße wird verkleinert</string>
+    <string name="simple_mode_summary">Lesbarkeit von Text verbessern und Bildschirmlayout sowie ‑bedienung vereinfachen</string>
 </resources>

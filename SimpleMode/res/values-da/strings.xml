@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Enheden vender tilbage til sine tidligere indstillinger</string>
     <string name="simple_view_feature_enabled_dialog_message">Din nuværende skrifttype er større end i indstillingerne for Enkel visning. Hvis du bruger Enkel visning, mindskes skriftstørrelsen.</string>
     <string name="simple_view_feature_enabled_dialog_title">Skriftstørrelsen mindskes</string>
+    <string name="simple_mode_summary">Forbedret tekstlæsbarhed og forenklet skærmlayout og navigation</string>
 </resources>

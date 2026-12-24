@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Zařízení se vrátí k předchozímu nastavení</string>
     <string name="simple_view_feature_enabled_dialog_message">Aktuální písmo je větší než nastavení zjednodušeného zobrazení. Když použijete zjednodušené zobrazení, písmo se zmenší.</string>
     <string name="simple_view_feature_enabled_dialog_title">Písmo se zmenší</string>
+    <string name="simple_mode_summary">Lepší čitelnost textu, jednodušší rozvržení obrazovky a snazší navigace</string>
 </resources>

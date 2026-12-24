@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">तपाईंको डिभाइसमा योभन्दा पहिलेकै सेटिङ लागू हुने छ</string>
     <string name="simple_view_feature_enabled_dialog_message">तपाईंले हाल सेट गर्नुभएको फन्ट \"सिम्पल भ्यू\" का सेटिङमा सेट गरिएको फन्टभन्दा अझ ठुलो छ। तपाईंले \"सिम्पल भ्यू\" अन गर्नुभयो भने फन्टको आकार कम हुने छ।</string>
     <string name="simple_view_feature_enabled_dialog_title">फन्टको आकार कम हुने छ</string>
+    <string name="simple_mode_summary">टेक्स्ट अझ सजिलोसँग पढ्न मिल्ने बनाउनुहोस् र स्क्रिनको लेआउट तथा नेभिगेसन गर्ने सुविधा अझ सरल बनाउनुहोस्</string>
 </resources>

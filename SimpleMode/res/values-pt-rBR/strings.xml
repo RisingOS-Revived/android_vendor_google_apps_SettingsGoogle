@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Seu dispositivo vai retornar às configurações anteriores</string>
     <string name="simple_view_feature_enabled_dialog_message">Sua fonte atual é maior que as configurações da Tela Simplificada. Usar esse recurso vai reduzir o tamanho da fonte.</string>
     <string name="simple_view_feature_enabled_dialog_title">O tamanho da fonte será reduzido</string>
+    <string name="simple_mode_summary">Melhora a legibilidade do texto e simplifica o layout e a navegação da tela</string>
 </resources>

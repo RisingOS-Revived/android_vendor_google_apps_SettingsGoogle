@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Bus grąžinti ankstesni įrenginio nustatymai</string>
     <string name="simple_view_feature_enabled_dialog_message">Dabartinis šriftas didesnis nei nurodyta paprasto rodinio nustatymuose. Naudodami paprastą rodinį sumažinkite šriftą.</string>
     <string name="simple_view_feature_enabled_dialog_title">Šriftas bus sumažintas</string>
+    <string name="simple_mode_summary">Pagerinkite teksto skaitomumą ir supaprastinkite ekrano išdėstymą bei naršymą</string>
 </resources>

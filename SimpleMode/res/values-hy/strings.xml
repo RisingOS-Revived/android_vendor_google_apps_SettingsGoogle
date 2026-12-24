@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Ձեր սարքում կվերականգնվեն նախկին կարգավորումները</string>
     <string name="simple_view_feature_enabled_dialog_message">Ձեր ընթացիկ տառատեսակն ավելի մեծ է, քան պարզ դիտակերպի կարգավորումներում սահմանվածը։ Եթե միացնեք պարզ դիտակերպը, տառատեսակի չափսը կփոքրանա։</string>
     <string name="simple_view_feature_enabled_dialog_title">Տառատեսակի չափսը կփոքրանա</string>
+    <string name="simple_mode_summary">Բարելավեք տեքստի ընթեռնելիությունը և պարզեցրեք էկրանի տեսքն ու նավիգացիան</string>
 </resources>

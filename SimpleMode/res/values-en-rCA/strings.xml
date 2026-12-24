@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Your device will return to previous settings</string>
     <string name="simple_view_feature_enabled_dialog_message">Your current font is larger than the Simple View settings. Using Simple View will reduce your font size.</string>
     <string name="simple_view_feature_enabled_dialog_title">Font size will reduce</string>
+    <string name="simple_mode_summary">Improve text legibility, and simplify screen layout and navigation</string>
 </resources>

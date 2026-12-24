@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">デバイスの設定が前の状態に戻ります</string>
     <string name="simple_view_feature_enabled_dialog_message">現在のフォントは、シンプル設定のサイズより大きくなっています。シンプル設定を使用すると、フォントのサイズが小さくなります。</string>
     <string name="simple_view_feature_enabled_dialog_title">フォントのサイズが小さくなります</string>
+    <string name="simple_mode_summary">テキストの読みやすさを改善し、画面のレイアウトやナビゲーションをシンプルにします</string>
 </resources>

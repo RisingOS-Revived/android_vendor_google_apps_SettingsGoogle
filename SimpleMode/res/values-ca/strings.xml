@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">El dispositiu tornarà a la configuració anterior</string>
     <string name="simple_view_feature_enabled_dialog_message">El cos de font actual és superior al de la configuració de Vista simplificada. Vista simplificada reduirà el cos de font.</string>
     <string name="simple_view_feature_enabled_dialog_title">Es reduirà el cos de font</string>
+    <string name="simple_mode_summary">Millora la llegibilitat del text i simplifica la navegació i el disseny de la pantalla</string>
 </resources>

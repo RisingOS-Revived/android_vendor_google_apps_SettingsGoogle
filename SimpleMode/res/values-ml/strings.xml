@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">നിങ്ങളുടെ ഉപകരണം മുമ്പത്തെ ക്രമീകരണത്തിലേക്ക് മടങ്ങും</string>
     <string name="simple_view_feature_enabled_dialog_message">നിങ്ങളുടെ നിലവിലെ ഫോണ്ട് ലളിതമായ കാഴ്‌ച ക്രമീകരണത്തേക്കാൾ വലുതാണ്. ലളിതമായ കാഴ്‌ച ഉപയോഗിക്കുന്നത് നിങ്ങളുടെ ഫോണ്ട് വലുപ്പം കുറയ്ക്കും.</string>
     <string name="simple_view_feature_enabled_dialog_title">ഫോണ്ട് വലുപ്പം കുറയ്ക്കും</string>
+    <string name="simple_mode_summary">ടെക്സ്റ്റിന്റെ വ്യക്തത മെച്ചപ്പെടുത്തുക, സ്ക്രീൻ ലേഔട്ടും നാവിഗേഷനും ലളിതമാക്കുക</string>
 </resources>

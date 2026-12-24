@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">आपके डिवाइस की सेटिंग पहले जैसी हो जाएंगी</string>
     <string name="simple_view_feature_enabled_dialog_message">फ़िलहाल, आपके फ़ॉन्ट का साइज़ सिंपल व्यू की सेटिंग के फ़ॉन्ट साइज़ से बड़ा है. सिंपल व्यू का इस्तेमाल करने पर, फ़ॉन्ट साइज़ छोटा हो जाएगा.</string>
     <string name="simple_view_feature_enabled_dialog_title">फ़ॉन्ट साइज़ छोटा हो जाएगा</string>
+    <string name="simple_mode_summary">टेक्स्ट को आसानी से पढ़ने लायक बनाएं और स्क्रीन के लेआउट और नेविगेशन को आसान बनाएं</string>
 </resources>

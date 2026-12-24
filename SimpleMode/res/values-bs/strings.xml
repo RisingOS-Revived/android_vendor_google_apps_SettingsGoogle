@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Uređaj će se vratiti na prethodne postavke</string>
     <string name="simple_view_feature_enabled_dialog_message">Trenutni font je veći od postavki jednostavnog prikaza. Korištenjem jednostavnog prikaza smanjit će se veličina fonta.</string>
     <string name="simple_view_feature_enabled_dialog_title">Font će se smanjiti</string>
+    <string name="simple_mode_summary">Poboljšajte čitljivost teksta te pojednostavite raspored ekrana i navigaciju na njemu</string>
 </resources>

@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">თქვენი მოწყობილობა დაბრუნდება წინა პარამეტრებზე</string>
     <string name="simple_view_feature_enabled_dialog_message">თქვენი მიმდინარე შრიფტი მარტივი ხედის პარამეტრებზე დიდია. მარტივი ხედის პარამეტრის გამოყენება შეამცირებს თქვენი შრიფტის ზომას.</string>
     <string name="simple_view_feature_enabled_dialog_title">შრიფტის ზომა შემცირდება</string>
+    <string name="simple_mode_summary">ტექსტის გარჩევადობის გაუმჯობესება და ეკრანის განლაგების და ნავიგაციის გამარტივება</string>
 </resources>

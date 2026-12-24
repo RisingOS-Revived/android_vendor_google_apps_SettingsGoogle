@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Eszköze visszaáll a korábbi beállításaira</string>
     <string name="simple_view_feature_enabled_dialog_message">Az aktuális betűméret nagyobb, mint ami az Egyszerűsített nézet beállításaiban található. Az Egyszerűsített nézet használatával kisebbre állítja a betűméretet.</string>
     <string name="simple_view_feature_enabled_dialog_title">Kisebb lesz a betűméret</string>
+    <string name="simple_mode_summary">Szöveg olvashatóságának javítása, valamint a képernyőelrendezés és a navigáció egyszerűsítése</string>
 </resources>

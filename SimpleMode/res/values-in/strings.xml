@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Perangkat Anda akan kembali ke setelan sebelumnya</string>
     <string name="simple_view_feature_enabled_dialog_message">Font Anda saat ini lebih besar dari setelan Tampilan Sederhana. Menggunakan Tampilan Sederhana akan memperkecil ukuran font Anda.</string>
     <string name="simple_view_feature_enabled_dialog_title">Ukuran font akan berkurang</string>
+    <string name="simple_mode_summary">Tingkatkan keterbacaan teks serta sederhanakan navigasi dan tata letak layar</string>
 </resources>

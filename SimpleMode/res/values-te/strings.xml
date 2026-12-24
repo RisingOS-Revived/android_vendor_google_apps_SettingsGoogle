@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">మీ డివైజ్ మునుపటి సెట్టింగ్‌లకు తిరిగి మారుతుంది</string>
     <string name="simple_view_feature_enabled_dialog_message">మీ ప్రస్తుత ఫాంట్, సులభమైన వీక్షణ సెట్టింగ్‌ల కంటే పెద్దది. సులభమైన వీక్షణను ఉపయోగిస్తే మీ ఫాంట్ సైజ్ తగ్గుతుంది.</string>
     <string name="simple_view_feature_enabled_dialog_title">ఫాంట్ సైజ్ తగ్గుతుంది</string>
+    <string name="simple_mode_summary">టెక్స్ట్ స్పష్టతను మెరుగుపరుస్తుంది, స్క్రీన్ లేఅవుట్‌ను, నావిగేషన్‌ను సులభతరం చేస్తుంది</string>
 </resources>

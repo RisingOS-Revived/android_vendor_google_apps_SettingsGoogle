@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">裝置將恢復先前的設定</string>
     <string name="simple_view_feature_enabled_dialog_message">目前的字型比簡易模式設定的字型大。如果使用簡易模式，字型會變小。</string>
     <string name="simple_view_feature_enabled_dialog_title">字型會變小</string>
+    <string name="simple_mode_summary">方便使用者閱讀文字，並簡化螢幕版面配置和瀏覽方式</string>
 </resources>

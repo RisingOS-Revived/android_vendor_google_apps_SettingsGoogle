@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Thiết bị của bạn sẽ quay về các chế độ cài đặt trước</string>
     <string name="simple_view_feature_enabled_dialog_message">Phông chữ hiện tại lớn hơn phông chữ được đặt trong Chế độ xem đơn giản. Cỡ chữ sẽ giảm xuống khi bạn dùng Chế độ xem đơn giản.</string>
     <string name="simple_view_feature_enabled_dialog_title">Cỡ chữ sẽ giảm</string>
+    <string name="simple_mode_summary">Cải thiện văn bản để dễ đọc hơn, đồng thời đơn giản hoá bố cục và cách điều hướng trên màn hình</string>
 </resources>

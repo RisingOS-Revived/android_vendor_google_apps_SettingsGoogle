@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">ඔබේ උපාංගය පෙර සැකසීම්වලට ආපසු යයි</string>
     <string name="simple_view_feature_enabled_dialog_message">ඔබේ වත්මන් අකුරු වර්ගය සරල දසුන් සැකසීම්වලට වඩා විශාලයි. සරල දසුන භාවිත කිරීම ඔබේ අකුරු ප්‍රමාණය අඩු කරයි.</string>
     <string name="simple_view_feature_enabled_dialog_title">අකුරු ප්‍රමාණය අඩු වෙයි</string>
+    <string name="simple_mode_summary">පාඨ පැහැදිලි බව දියුණු කරන්න, සහ තිර පිරිසැලසුම සහ සංචලනය සරල කරන්න</string>
 </resources>

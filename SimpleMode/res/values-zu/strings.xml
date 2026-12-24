@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Idivayisi yakho izobuyela kumasethingi angaphambilini</string>
     <string name="simple_view_feature_enabled_dialog_message">Ifonti yakho yamanje yinkulu kunamasethingi Wokubuka Okulula. Ukusebenzisa Ukubuka Okulula kuzokwehlisa usayizi wefonti yakho.</string>
     <string name="simple_view_feature_enabled_dialog_title">Usayizi wefonti uzokwehla</string>
+    <string name="simple_mode_summary">Thuthukisa ukufaneleka kombhalo, futhi wenze lula uhlaka lwesikrini nokufuna</string>
 </resources>

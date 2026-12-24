@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">O dispositivo vai voltar às definições anteriores</string>
     <string name="simple_view_feature_enabled_dialog_message">O tipo de letra atual é maior do que as definições da Vista simples. A utilização da Vista simples reduz o tamanho do tipo de letra.</string>
     <string name="simple_view_feature_enabled_dialog_title">O tamanho do tipo de letra vai ser reduzido</string>
+    <string name="simple_mode_summary">Melhore a legibilidade do texto e simplifique a navegação e o esquema do ecrã</string>
 </resources>

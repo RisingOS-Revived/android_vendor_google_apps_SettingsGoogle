@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">መሣሪያዎ ወደ ቀዳሚዎቹ ቅንብሮች ይመለሳል</string>
     <string name="simple_view_feature_enabled_dialog_message">የአሁኑ ቅርጸ-ቁምፊዎ ከቀላል ዕይታ ቅንብሮች የበለጠ ነው። ቀላል ዕይታን መጠቀም የቅርጸ-ቁምፊዎን መጠን ይቀንሳል።</string>
     <string name="simple_view_feature_enabled_dialog_title">የቅርጸ-ቁምፊ መጠን ይቀንሳል</string>
+    <string name="simple_mode_summary">የጽሁፍ ተነባቢነትን ያሻሽሉ እና የማያ ገፅ አቀማመጥን እና አሰሳን ያቅልሉ</string>
 </resources>

@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Dispozitivul va reveni la setările anterioare</string>
     <string name="simple_view_feature_enabled_dialog_message">Fontul actual este mai mare decât cel din setările Vizualizării simplificate. Dacă folosești Vizualizarea simplificată, dimensiunea fontului va fi redusă.</string>
     <string name="simple_view_feature_enabled_dialog_title">Dimensiunea fontului va fi redusă</string>
+    <string name="simple_mode_summary">Îmbunătățește lizibilitatea textului și simplifică navigarea și aspectul ecranului</string>
 </resources>

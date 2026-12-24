@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Вашиот уред ќе се врати на претходните поставки</string>
     <string name="simple_view_feature_enabled_dialog_message">Вашиот фонт во моментов е поголем од поставките за „Едноставен приказ“. Вашиот фонт ќе се намали ако користите „Едноставен приказ“.</string>
     <string name="simple_view_feature_enabled_dialog_title">Фонтот ќе се намали</string>
+    <string name="simple_mode_summary">Подобрете ја читливоста на текстот и поедноставете ги распоредот и движењето на екранот</string>
 </resources>

@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">آپ کا آلہ پچھلی ترتیبات پر واپس لوٹ جائے گا</string>
     <string name="simple_view_feature_enabled_dialog_message">آپ کا موجودہ فونٹ آسان منظر کی ترتیبات سے بڑا ہے۔ آسان منظر استعمال کرنے سے آپ کے فونٹ کا سائز کم ہو جائے گا۔</string>
     <string name="simple_view_feature_enabled_dialog_title">فونٹ کا سائز کم ہو جائے گا</string>
+    <string name="simple_mode_summary">ٹیکسٹ کی شفافیت کو بہتر بنائیں اور اسکرین لے آؤٹ اور نیویگیشن کو آسان بنائیں</string>
 </resources>

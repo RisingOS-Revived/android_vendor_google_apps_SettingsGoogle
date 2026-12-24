@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Kifaa chako kitarejesha mipangilio ya awali</string>
     <string name="simple_view_feature_enabled_dialog_message">Fonti yako ya sasa ni kubwa kuliko ya mipangilio ya kipengele cha Mwonekano Rahisi. Hatua ya kutumia kipengele cha Mwonekano Rahisi, itapunguza ukubwa wa fonti yako.</string>
     <string name="simple_view_feature_enabled_dialog_title">Ukubwa wa fonti utapunguka</string>
+    <string name="simple_mode_summary">Boresha hali ya kusomeka kwa maandishi na ufanye muundo na utumiaji wa skrini uwe rahisi</string>
 </resources>

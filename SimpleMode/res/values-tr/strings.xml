@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Cihazınız önceki ayarlara geri döner</string>
     <string name="simple_view_feature_enabled_dialog_message">Mevcut yazı tipiniz, Sade Görünüm ayarlarından daha büyük. Sade Görünüm\'ü kullandığınızda yazı tipi boyutunuz küçültülür.</string>
     <string name="simple_view_feature_enabled_dialog_title">Yazı tipi boyutu küçültülecek</string>
+    <string name="simple_mode_summary">Metin okunabilirliğini artırın, ekran düzenini ve gezinme işlemini basitleştirin</string>
 </resources>

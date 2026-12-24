@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Na urządzeniu zostaną przywrócone poprzednie ustawienia</string>
     <string name="simple_view_feature_enabled_dialog_message">Obecna czcionka jest większa niż w ustawieniach widoku uproszczonego. Użycie widoku uproszczonego spowoduje zmniejszenie czcionki.</string>
     <string name="simple_view_feature_enabled_dialog_title">Czcionka zostanie zmniejszona</string>
+    <string name="simple_mode_summary">Popraw czytelność tekstu i uprość nawigację oraz układ ekranu</string>
 </resources>

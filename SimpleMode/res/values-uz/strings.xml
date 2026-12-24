@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Qurilma avvalgi sozlamalarga qaytariladi</string>
     <string name="simple_view_feature_enabled_dialog_message">Joriy shrift Oddiy koʻrinish sozlamalaridan kattaroq. Oddiy koʻrinishda shrift oʻlchami kichrayadi.</string>
     <string name="simple_view_feature_enabled_dialog_title">Shrift oʻlchami kichrayadi</string>
+    <string name="simple_mode_summary">Matn tushunilishini yaxshilang, ekran dizayni va navigatsiyani soddalashtiring</string>
 </resources>

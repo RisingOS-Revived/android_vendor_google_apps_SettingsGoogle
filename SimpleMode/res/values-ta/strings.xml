@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">உங்கள் சாதனம் முந்தைய அமைப்புகளுக்கு மாறிவிடும்</string>
     <string name="simple_view_feature_enabled_dialog_message">உங்கள் தற்போதைய எழுத்து வடிவம் எளிய காட்சி அமைப்புகளில் இருப்பதைவிடப் பெரிதாக உள்ளது. எளிய காட்சியைப் பயன்படுத்தினால் உங்கள் எழுத்து வடிவத்தின் அளவு குறைந்துவிடும்.</string>
     <string name="simple_view_feature_enabled_dialog_title">எழுத்து வடிவத்தின் அளவு குறைந்துவிடும்</string>
+    <string name="simple_mode_summary">வார்த்தைகளின் தெளிவுத்தன்மையை மேம்படுத்தலாம், திரையின் தளவமைப்பையும் வழிசெலுத்தலையும் எளிமையாக்கலாம்</string>
 </resources>

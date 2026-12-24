@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Fyrri stillingar tækisins virkjast aftur</string>
     <string name="simple_view_feature_enabled_dialog_message">Núverandi letur er stærra en í einfaldri sýn. Ef þú notar einfalda sýn mun letrið minnka.</string>
     <string name="simple_view_feature_enabled_dialog_title">Letur mun minnka</string>
+    <string name="simple_mode_summary">Bættu læsileika texta og einfaldaðu skjáútlit og flettur</string>
 </resources>

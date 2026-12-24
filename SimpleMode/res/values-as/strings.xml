@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">আপোনাৰ ডিভাইচটো পূৰ্বৱৰ্তী ছেটিঙলৈ উভতি যাব</string>
     <string name="simple_view_feature_enabled_dialog_message">আপোনাৰ বৰ্তমানৰ ফণ্টটো সৰল ভিউৰ ছেটিঙতকৈ ডাঙৰ। সৰল ভিউ ব্যৱহাৰ কৰাটোৱে আপোনাৰ ফণ্টৰ আকাৰ কমাব।</string>
     <string name="simple_view_feature_enabled_dialog_title">ফণ্টৰ আকাৰ কমিব</string>
+    <string name="simple_mode_summary">পাঠৰ স্পষ্টতা উন্নত কৰক আৰু স্ক্ৰীনৰ লে’আউট আৰু নেভিগে’শ্বন সৰল কৰক</string>
 </resources>

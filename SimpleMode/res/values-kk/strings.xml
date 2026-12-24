@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Құрылғыңыз бұрынғы параметрлеріне оралады</string>
     <string name="simple_view_feature_enabled_dialog_message">Қолданыстағы қаріп қарапайым режим параметрлеріндегі қаріптен үлкенірек. Қарапайым режимді қолдану кезінде қаріп өлшемі кішірейеді.</string>
     <string name="simple_view_feature_enabled_dialog_title">Қаріп өлшемі кішірейеді</string>
+    <string name="simple_mode_summary">Мәтіннің оқылуын, экран дизайнын, навигацияны жеңілдету</string>
 </resources>

@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Cihaz əvvəlki ayarlara qayıdacaq</string>
     <string name="simple_view_feature_enabled_dialog_message">Cari şrift Sadə Baxış ayarlarından böyükdür. Sadə Baxışdan istifadə etdikdə şrift ölçüsü kiçildiləcək.</string>
     <string name="simple_view_feature_enabled_dialog_title">Şrift ölçüsü kiçildiləcək</string>
+    <string name="simple_mode_summary">Mətn oxunuşunu təkmilləşdirin, ekran düzəni və naviqasiyanı sadələşdirin</string>
 </resources>

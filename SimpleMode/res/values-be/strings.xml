@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Прылада вернецца да папярэдніх налад</string>
     <string name="simple_view_feature_enabled_dialog_message">Бягучы шрыфт большы, чым той, які зададзены ў простым рэжыме. Калі ўключыць гэты рэжым, памер шрыфту будзе паменшаны.</string>
     <string name="simple_view_feature_enabled_dialog_title">Памер шрыфту паменшыцца</string>
+    <string name="simple_mode_summary">Павышаная разборлівасць тэксту, спрошчаная кампаноўка экрана і навігацыя</string>
 </resources>

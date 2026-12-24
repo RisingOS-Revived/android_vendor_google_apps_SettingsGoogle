@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Naprava bo preklopila nazaj na prejšnje nastavitve</string>
     <string name="simple_view_feature_enabled_dialog_message">Trenutna velikost pisave je večja od velikosti pri nastavitvah preprostega pogleda. Če uporabite preprosti pogled, se bo velikost pisave zmanjšala.</string>
     <string name="simple_view_feature_enabled_dialog_title">Velikost pisave se bo zmanjšala</string>
+    <string name="simple_mode_summary">Izboljšajte berljivost besedila ter poenostavite postavitev zaslona in premikanje po njem</string>
 </resources>

@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">دستگاه شما به تنظیمات قبلی برمی‌گردد</string>
     <string name="simple_view_feature_enabled_dialog_message">قلم فعلی شما بزرگ‌تر از تنظیمات «نمای ساده» است. استفاده از «نمای ساده» اندازه قلم را کاهش می‌دهد.</string>
     <string name="simple_view_feature_enabled_dialog_title">اندازه قلم کاهش خواهد یافت</string>
+    <string name="simple_mode_summary">می‌توانید خوانایی نوشتار را بهبود دهید و پیمایش و چیدمان صفحه را ساده کنید</string>
 </resources>

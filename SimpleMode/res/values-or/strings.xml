@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">ଆପଣଙ୍କ ଡିଭାଇସ ପୂର୍ବ ସେଟିଂସକୁ ଫେରିଯିବ</string>
     <string name="simple_view_feature_enabled_dialog_message">ଆପଣଙ୍କ ବର୍ତ୍ତମାନର ଫଣ୍ଟ ସରଳ ଭ୍ୟୁ ସେଟିଂସଠାରୁ ବଡ଼ ଅଟେ। ସରଳ ଭ୍ୟୁ ବ୍ୟବହାର କରିବା ଫଳରେ ଏହା ଆପଣଙ୍କ ଫଣ୍ଟର ସାଇଜକୁ ହ୍ରାସ କରିଦେବ।</string>
     <string name="simple_view_feature_enabled_dialog_title">ଫଣ୍ଟ ସାଇଜ ହ୍ରାସ ପାଇବ</string>
+    <string name="simple_mode_summary">ଟେକ୍ସଟ ସ୍ପଷ୍ଟତା ଉନ୍ନତ କରନ୍ତୁ ଏବଂ ସ୍କ୍ରିନ ଲେଆଉଟ ଓ ନାଭିଗେସନକୁ ସରଳ କରନ୍ତୁ</string>
 </resources>

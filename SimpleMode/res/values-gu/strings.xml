@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">તમારું ડિવાઇસ અગાઉના સેટિંગ પર પાછું ફરશે</string>
     <string name="simple_view_feature_enabled_dialog_message">તમારો વર્તમાન ફૉન્ટ સિમ્પલ વ્યૂ સેટિંગ કરતાં મોટો છે. સિમ્પલ વ્યૂનો ઉપયોગ કરવાથી તમારા ફૉન્ટનું કદ ઘટશે.</string>
     <string name="simple_view_feature_enabled_dialog_title">ફૉન્ટનું કદ ઘટશે</string>
+    <string name="simple_mode_summary">ટેક્સ્ટની સુવાચ્યતા બહેતર બનાવો તેમજ સ્ક્રીન લેઆઉટ અને નૅવિગેશનને સરળ બનાવો</string>
 </resources>

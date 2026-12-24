@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Teie seade naaseb eelmistele seadetele</string>
     <string name="simple_view_feature_enabled_dialog_message">Teie praegune font on suurem kui režiimi Lihtne vaade seadetes. Režiimi Lihtne vaade kasutamisel muutub teie fondi suurus väiksemaks.</string>
     <string name="simple_view_feature_enabled_dialog_title">Fondi suurus muutub väiksemaks</string>
+    <string name="simple_mode_summary">Täiustage teksti loetavust ning hõlbustage ekraanipaigutust ja navigeerimist</string>
 </resources>

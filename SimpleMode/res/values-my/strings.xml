@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">သင့်စက်သည် ယခင်ဆက်တင်များသို့ ပြန်ပြောင်းပါမည်</string>
     <string name="simple_view_feature_enabled_dialog_message">သင့်လက်ရှိဖောင့်သည် ‘ရိုးရှင်းမြင်ကွင်း’ ဆက်တင်များထက် ပိုကြီးသည်။ ‘ရိုးရှင်းမြင်ကွင်း’ သုံးခြင်းဖြင့် ဖောင့်အရွယ်အစား သေးသွားပါမည်။</string>
     <string name="simple_view_feature_enabled_dialog_title">ဖောင့်အရွယ်အစား သေးသွားပါမည်</string>
+    <string name="simple_mode_summary">စာသားရှင်းလင်းပီသပြီး စခရင်အပြင်အဆင်နှင့် လမ်းညွှန်တို့ ရိုးရှင်းသည်</string>
 </resources>

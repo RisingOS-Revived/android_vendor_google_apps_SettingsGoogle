@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">ನಿಮ್ಮ ಸಾಧನವು ಹಿಂದಿನ ಸೆಟ್ಟಿಂಗ್‌ಗಳಿಗೆ ಮರಳುತ್ತದೆ</string>
     <string name="simple_view_feature_enabled_dialog_message">ನಿಮ್ಮ ಪ್ರಸ್ತುತ ಫಾಂಟ್, ಸಿಂಪಲ್ ವ್ಯೂ ಸೆಟ್ಟಿಂಗ್‌ಗಳಿಗಿಂತ ದೊಡ್ಡದಾಗಿದೆ. ಸಿಂಪಲ್ ವ್ಯೂ ಅನ್ನು ಬಳಸಿದರೆ, ಫಾಂಟ್‌ನ ಗಾತ್ರ ಸಣ್ಣದಾಗುತ್ತದೆ.</string>
     <string name="simple_view_feature_enabled_dialog_title">ಫಾಂಟ್‌ನ ಗಾತ್ರ ಸಣ್ಣದಾಗುತ್ತದೆ</string>
+    <string name="simple_mode_summary">ಪಠ್ಯದ ಸ್ಪಷ್ಟತೆಯನ್ನು ಸುಧಾರಿಸುತ್ತದೆ ಮತ್ತು ಸ್ಕ್ರೀನ್ ಲೇಔಟ್ ಹಾಗೂ ನ್ಯಾವಿಗೇಷನ್ ಅನ್ನು ಸರಳಗೊಳಿಸುತ್ತದೆ</string>
 </resources>

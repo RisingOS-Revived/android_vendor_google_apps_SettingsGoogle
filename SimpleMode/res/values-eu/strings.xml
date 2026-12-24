@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Aurreko ezarpenak leheneratuko dira gailuan</string>
     <string name="simple_view_feature_enabled_dialog_message">Oraingo letra ikuspegi sinplearen ezarpenei dagokiena baino handiagoa da. Ikuspegi sinplea erabiltzen baduzu, letra-tamaina txikiagoa izango da.</string>
     <string name="simple_view_feature_enabled_dialog_title">Letra-tamaina txikitu egingo da</string>
+    <string name="simple_mode_summary">Hobetu testuaren irakurgarritasuna eta sinplifikatu pantailaren diseinua eta nabigazioa</string>
 </resources>

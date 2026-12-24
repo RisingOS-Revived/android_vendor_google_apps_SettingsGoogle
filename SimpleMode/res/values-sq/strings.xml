@@ -16,4 +16,5 @@
     <string name="simple_view_feature_disabled_dialog_title">Pajisja jote do të kthehet te cilësimet e mëparshme</string>
     <string name="simple_view_feature_enabled_dialog_message">Fonti yt aktual është më i madh se në cilësimet e \"Pamjes së thjeshtë\". Përdorimi i \"Pamjes së thjeshtë\" do të zvogëlojë madhësinë e fontit.</string>
     <string name="simple_view_feature_enabled_dialog_title">Madhësia e fontit do të zvogëlohet</string>
+    <string name="simple_mode_summary">Përmirëso lexueshmërinë e tekstit dhe thjeshto navigimin dhe strukturën e ekranit</string>
 </resources>
